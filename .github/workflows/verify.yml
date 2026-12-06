@@ -11,11 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Replay from raw datasets (bare python3 -I)
-        run: python3 -I scripts/replay_voi.py --stdout-only
+        run: python3 -I scripts/replay_voi.py --stdout-only --json
       - name: Run standalone fail-closed verifier
-        run: python3 -I scripts/verify_voi_bench.py
+        run: python3 -I scripts/verify_voi_bench.py --json
       - name: Run hostile --self-test-lies suite
-        run: python3 -I scripts/verify_voi_bench.py --self-test-lies
+        run: python3 -I scripts/verify_voi_bench.py --self-test-lies --json
       - name: Run zero-mock unit tests
         run: python3 -I tests/test_voi_bench.py
       - name: Check zero bytecode clutter

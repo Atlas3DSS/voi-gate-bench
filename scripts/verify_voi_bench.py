@@ -255,6 +255,8 @@ def verify_repo(repo_root: Path) -> dict[str, Any]:
     if isinstance(target_payload, dict):
         if target_payload.get("schema") != replay_voi.SCHEMA_VERSION:
             errors.append(f"BAD_SCHEMA: {target_payload.get('schema')!r}")
+        if target_payload.get("schema_version") != replay_voi.SCHEMA_SEMVER:
+            errors.append(f"BAD_SCHEMA_VERSION: {target_payload.get('schema_version')!r}")
         if target_payload.get("certifies_zero_unknowns") is not False:
             errors.append("ANTI_SCAM_VIOLATION: top-level certifies_zero_unknowns must be false")
 
@@ -292,6 +294,8 @@ def verify_repo(repo_root: Path) -> dict[str, Any]:
 
     return {
         "schema": "voi-gate-bench-verify-v1",
+        "schema_version": replay_voi.SCHEMA_SEMVER,
+        "certifies_zero_unknowns": False,
         "ok": len(errors) == 0,
         "error_count": len(errors),
         "errors": errors,
@@ -458,6 +462,8 @@ def run_self_test_lies(repo_root: Path) -> dict[str, Any]:
     all_passed = all(p["passed"] for p in probes)
     return {
         "schema": "voi-gate-bench-self-test-lies-v1",
+        "schema_version": replay_voi.SCHEMA_SEMVER,
+        "certifies_zero_unknowns": False,
         "ok": all_passed,
         "total_probes": len(probes),
         "passed_probes": sum(1 for p in probes if p["passed"]),
@@ -478,11 +484,16 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Run clean control + 12 hostile restamped/structural lie probes on isolated temp copies.",
     )
+    parser.add_argument(
+        "--json",
+        action="store_true",
+        help="Emit deterministic canonical JSON output (default output format; explicit Agent endpoint flag).",
+    )
     args = parser.parse_args(argv)
 
     result = run_self_test_lies(args.repo_root) if args.self_test_lies else verify_repo(args.repo_root)
     sys.stdout.write(json.dumps(result, indent=2, sort_keys=True, allow_nan=False) + "\n")
-    return 0 if result["ok"] else 2
+    return 0 if result["ok"] else 1
 
 
 if __name__ == "__main__":

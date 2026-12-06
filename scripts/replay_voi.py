@@ -31,6 +31,7 @@ from pathlib import Path
 from typing import Any
 
 SCHEMA_VERSION = "voi-gate-bench-replay-v1"
+SCHEMA_SEMVER = "1.0.0"
 FATIGUE_SWEEP_ALPHAS = (0.0, 0.5, 1.0, 2.0, 4.0)
 
 DEFAULT_DATASET_A_ASSUMPTIONS = {
@@ -511,6 +512,8 @@ def _evaluate_run_matrix(
     ]
 
     return {
+        "schema": SCHEMA_VERSION,
+        "schema_version": SCHEMA_SEMVER,
         "dataset_id": dataset_id,
         "title": title,
         "certifies_zero_unknowns": False,
@@ -1017,6 +1020,8 @@ def replay_dataset_b(
     regime2 = [e["gate"] for e in evaluated_gates if e["regime"] == "regime_2_net_drag"]
 
     return {
+        "schema": SCHEMA_VERSION,
+        "schema_version": SCHEMA_SEMVER,
         "dataset_id": "dataset_b_audit_ledger",
         "title": "Dataset B: Full Unedited Multi-Agent Audit Ledger (226 Failure Shapes + 398 Ledger Runs)",
         "certifies_zero_unknowns": False,
@@ -1203,6 +1208,7 @@ def build_full_replay(repo_root: Path) -> dict[str, Any]:
     dataset_b = replay_dataset_b(repo_root)
     return {
         "schema": SCHEMA_VERSION,
+        "schema_version": SCHEMA_SEMVER,
         "certifies_zero_unknowns": False,
         "equation": {
             "delta_cost": "DeltaCost(g) = C_g + (1 - p) * FPR_g * C_fp - p * TPR_eff(g, alpha) * L_esc",
@@ -1249,6 +1255,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Print the expected CSV schema template to stdout and exit.",
     )
+    parser.add_argument(
+        "--json",
+        action="store_true",
+        help="Emit deterministic canonical JSON output (default output format; explicit Agent endpoint flag).",
+    )
     parser.add_argument("--stdout-only", action="store_true", help="Print compact summary without writing output file.")
     args = parser.parse_args(argv)
 
@@ -1256,30 +1267,43 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.write(CSV_TEMPLATE)
         return 0
 
-    if args.csv is not None:
-        result = replay_custom_csv(
-            args.csv,
-            l_esc=args.l_esc,
-            c_fp=args.c_fp,
-            alpha=args.alpha,
-            primary_gate=args.primary_gate,
-        )
-        if args.output is not None and not args.stdout_only:
-            write_deterministic_json(result, args.output)
-        sys.stdout.write(json.dumps(result, indent=2, sort_keys=True, allow_nan=False) + "\n")
-        return 0
+    try:
+        if args.csv is not None:
+            result = replay_custom_csv(
+                args.csv,
+                l_esc=args.l_esc,
+                c_fp=args.c_fp,
+                alpha=args.alpha,
+                primary_gate=args.primary_gate,
+            )
+            if args.output is not None and not args.stdout_only:
+                write_deterministic_json(result, args.output)
+            sys.stdout.write(json.dumps(result, indent=2, sort_keys=True, allow_nan=False) + "\n")
+            return 0
 
-    repo_root = args.repo_root.resolve()
-    payload = build_full_replay(repo_root)
-    out_path = args.output if args.output is not None else (repo_root / "results" / "voi_replay_summary.json")
-    if not args.stdout_only:
-        write_deterministic_json(payload, out_path)
+        repo_root = args.repo_root.resolve()
+        payload = build_full_replay(repo_root)
+        out_path = args.output if args.output is not None else (repo_root / "results" / "voi_replay_summary.json")
+        if not args.stdout_only:
+            write_deterministic_json(payload, out_path)
+    except (ValueError, OSError) as exc:
+        err_obj = {
+            "schema": SCHEMA_VERSION,
+            "schema_version": SCHEMA_SEMVER,
+            "certifies_zero_unknowns": False,
+            "ok": False,
+            "error": str(exc),
+        }
+        sys.stdout.write(json.dumps(err_obj, indent=2, sort_keys=True, allow_nan=False) + "\n")
+        return 1
 
     da = payload["datasets"]["dataset_a_pytest_ci"]
     db = payload["datasets"]["dataset_b_audit_ledger"]
     summary = {
         "schema": payload["schema"],
+        "schema_version": payload["schema_version"],
         "certifies_zero_unknowns": payload["certifies_zero_unknowns"],
+        "ok": True,
         "dataset_a": {
             "n_runs": da["measured_facts"]["n_runs"],
             "n_defective_runs": da["measured_facts"]["n_defective_runs"],

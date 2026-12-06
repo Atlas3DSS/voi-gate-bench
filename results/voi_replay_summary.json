@@ -4296,6 +4296,8 @@
           }
         ]
       },
+      "schema": "voi-gate-bench-replay-v1",
+      "schema_version": "1.0.0",
       "title": "Dataset A: pytest-dev/pytest GitHub Actions CI Matrix (84 Contiguous Completed Runs)"
     },
     "dataset_b_audit_ledger": {
@@ -4996,6 +4998,8 @@
           }
         ]
       },
+      "schema": "voi-gate-bench-replay-v1",
+      "schema_version": "1.0.0",
       "title": "Dataset B: Full Unedited Multi-Agent Audit Ledger (226 Failure Shapes + 398 Ledger Runs)"
     }
   },
@@ -5005,5 +5009,6 @@
     "effective_tpr": "TPR_eff(g, alpha) = TPR_g / (1 + alpha * FDR_g)",
     "marginal_delta_cost": "DeltaCost(g2 | g1) = C_g2 + (1 - p) * DeltaFPR(g2 | g1) * C_fp - p * DeltaTPR_eff(g2 | g1, alpha) * L_esc"
   },
-  "schema": "voi-gate-bench-replay-v1"
+  "schema": "voi-gate-bench-replay-v1",
+  "schema_version": "1.0.0"
 }

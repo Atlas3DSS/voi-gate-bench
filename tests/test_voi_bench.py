@@ -188,13 +188,35 @@ class TestReplayAndCli(unittest.TestCase):
 
         buf2 = io.StringIO()
         with redirect_stdout(buf2):
-            rc2 = replay_voi.main(["--repo-root", str(REPO_ROOT), "--stdout-only"])
+            rc2 = replay_voi.main(["--repo-root", str(REPO_ROOT), "--stdout-only", "--json"])
         self.assertEqual(rc2, 0)
         summary = json.loads(buf2.getvalue())
+        self.assertEqual(summary["schema_version"], replay_voi.SCHEMA_SEMVER)
         self.assertFalse(summary["certifies_zero_unknowns"])
+        self.assertTrue(summary["ok"])
         self.assertEqual(summary["dataset_a"]["n_runs"], 84)
         self.assertEqual(summary["dataset_b"]["ledger_total_rows"], 398)
         self.assertEqual(summary["dataset_b"]["failure_shapes_total_rows"], 226)
+
+        # Agent exit-code contract on replay_voi.py: 1 on FAIL, 2 on USAGE
+        err_buf = io.StringIO()
+        with redirect_stdout(err_buf):
+            rc_fail = replay_voi.main(["--csv", str(REPO_ROOT / "nonexistent_file.csv"), "--json"])
+        self.assertEqual(rc_fail, 1)
+        err_payload = json.loads(err_buf.getvalue())
+        self.assertFalse(err_payload["ok"])
+        self.assertEqual(err_payload["schema_version"], replay_voi.SCHEMA_SEMVER)
+        self.assertFalse(err_payload["certifies_zero_unknowns"])
+
+        with self.assertRaises(SystemExit) as cm_usage:
+            with io.StringIO() as devnull:
+                old_err = sys.stderr
+                sys.stderr = devnull
+                try:
+                    replay_voi.main(["--unknown-usage-flag"])
+                finally:
+                    sys.stderr = old_err
+        self.assertEqual(cm_usage.exception.code, 2)
 
         with tempfile.TemporaryDirectory(prefix="voi_cli_") as tmp:
             out_json = Path(tmp) / "replay.json"
@@ -342,10 +364,35 @@ class TestVerifierAndReadOnlySelfTestLies(unittest.TestCase):
     def test_verify_repo_and_self_test_lies_on_readonly_copy(self) -> None:
         buf = io.StringIO()
         with redirect_stdout(buf):
-            rc = verify_voi_bench.main(["--repo-root", str(REPO_ROOT)])
+            rc = verify_voi_bench.main(["--repo-root", str(REPO_ROOT), "--json"])
         self.assertEqual(rc, 0)
         out = json.loads(buf.getvalue())
         self.assertTrue(out["ok"], out["errors"])
+        self.assertEqual(out["schema_version"], replay_voi.SCHEMA_SEMVER)
+        self.assertFalse(out["certifies_zero_unknowns"])
+
+        # Agent exit-code contract on verify_voi_bench.py: 1 on FAIL, 2 on USAGE
+        with tempfile.TemporaryDirectory(prefix="voi_rc_") as tmp_rc:
+            bad_root = Path(tmp_rc) / "bad"
+            bad_root.mkdir()
+            fail_buf = io.StringIO()
+            with redirect_stdout(fail_buf):
+                rc_fail = verify_voi_bench.main(["--repo-root", str(bad_root), "--json"])
+            self.assertEqual(rc_fail, 1)
+            fail_obj = json.loads(fail_buf.getvalue())
+            self.assertFalse(fail_obj["ok"])
+            self.assertEqual(fail_obj["schema_version"], replay_voi.SCHEMA_SEMVER)
+            self.assertFalse(fail_obj["certifies_zero_unknowns"])
+
+        with self.assertRaises(SystemExit) as cm_vusage:
+            with io.StringIO() as devnull:
+                old_err = sys.stderr
+                sys.stderr = devnull
+                try:
+                    verify_voi_bench.main(["--unknown-usage-flag"])
+                finally:
+                    sys.stderr = old_err
+        self.assertEqual(cm_vusage.exception.code, 2)
 
         # Copy repo, chmod 0555/0444 strictly read-only, and run --self-test-lies against it
         with tempfile.TemporaryDirectory(prefix="voi_ro_") as tmp:
@@ -358,10 +405,12 @@ class TestVerifierAndReadOnlySelfTestLies(unittest.TestCase):
             try:
                 buf_lies = io.StringIO()
                 with redirect_stdout(buf_lies):
-                    rc_lies = verify_voi_bench.main(["--repo-root", str(ro_root), "--self-test-lies"])
+                    rc_lies = verify_voi_bench.main(["--repo-root", str(ro_root), "--self-test-lies", "--json"])
                 self.assertEqual(rc_lies, 0)
                 lies = json.loads(buf_lies.getvalue())
                 self.assertTrue(lies["ok"])
+                self.assertEqual(lies["schema_version"], replay_voi.SCHEMA_SEMVER)
+                self.assertFalse(lies["certifies_zero_unknowns"])
                 self.assertEqual(lies["passed_probes"], 13)
             finally:
                 for dirpath, dirnames, filenames in os.walk(ro_root):
@@ -438,6 +487,7 @@ class TestVerifierAndReadOnlySelfTestLies(unittest.TestCase):
             sum_p = c3 / "results" / "voi_replay_summary.json"
             s_obj = json.loads(sum_p.read_text(encoding="utf-8"))
             s_obj["schema"] = "wrong"
+            s_obj["schema_version"] = "0.0.0"
             s_obj["datasets"]["dataset_a_pytest_ci"]["certifies_zero_unknowns"] = True
             s_obj["datasets"]["dataset_a_pytest_ci"]["measured_facts"]["regime_3_missed_escapes"][
                 "certifies_zero_unknowns"
@@ -456,6 +506,7 @@ class TestVerifierAndReadOnlySelfTestLies(unittest.TestCase):
             self.assertIn("DATASET_B_INVALID_GITHUB_COMMIT_SHA", joined3)
             self.assertIn("DATASET_B_INVALID_HF_REVISION_SHA", joined3)
             self.assertIn("BAD_SCHEMA", joined3)
+            self.assertIn("BAD_SCHEMA_VERSION", joined3)
             self.assertIn("MISSING_REGIME_1", joined3)
             self.assertIn("MISSING_REGIME_2", joined3)
             self.assertIn("MISSING_REGIME_3", joined3)

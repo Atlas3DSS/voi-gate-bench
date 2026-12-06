@@ -1,6 +1,16 @@
 # voi-gate-bench
 
+**[Human (Browser UI)](#interactive-browser-viewer) · [Centaur (CLI & Audit Workflow)](#one-command-reproduction--1s-bare-python-stdlib) · [Agent (JSON Contract)](#three-endpoint-contract)**
+
 Zero-dependency, MIT-licensed benchmark and client-side browser replay tool measuring when a verification gate lowers total expected cost, adds net drag, or misses unseen defects.
+
+## Three-Endpoint Contract
+
+| Endpoint | Entry Point | Contract & Guarantees |
+|---|---|---|
+| **Human** | `index.html` (`styles.css`, `app.js`) | Zero-CDN, zero-tracker interactive browser viewer with hard visual separation between locked `MEASURED FACTS` (SHA-256 pinned) and `USER ASSUMPTIONS` ($L_{\mathrm{esc}}$, $C_{\mathrm{fp}}$, $\alpha$, primary gate $g_1$, assumed Dataset B $C_g$), plus client-side `Load Your Own CSV` using pure `textContent` / `createElement` (`0` `innerHTML`). |
+| **Centaur** | `/usr/bin/python3 -I scripts/replay_voi.py` & `scripts/verify_voi_bench.py` | 1-line `<1s` bare-stdlib replay from raw datasets or `--csv`, bidirectional `SHA256SUMS.txt` verification, and `--self-test-lies` (`13` clean/hostile restamped probes safe on `chmod 0555/0444` read-only copies, `PYC=0`). |
+| **Agent** | `results/voi_replay_summary.json` & `--json` CLI flag | Versioned deterministic JSON (`schema_version: "1.0.0"`, `certifies_zero_unknowns: false`) emitted by both `scripts/replay_voi.py --json` and `scripts/verify_voi_bench.py --json` with explicit exit codes: `0` = `PASS`, `1` = `FAIL`, `2` = `USAGE`. |
 
 ## Core Equation
 
@@ -57,20 +67,20 @@ All raw inputs are committed verbatim with SHA-256 pins in `SHA256SUMS.txt` and 
 
 ```sh
 # 1. Replay both real datasets from raw files (deterministically writes results/voi_replay_summary.json)
-/usr/bin/python3 -I scripts/replay_voi.py
+/usr/bin/python3 -I scripts/replay_voi.py --json
 
 # 2. Verify SHA-256 pins, raw-to-summary recomputation equality, anti-scam invariants, and UI hygiene
-/usr/bin/python3 -I scripts/verify_voi_bench.py
+/usr/bin/python3 -I scripts/verify_voi_bench.py --json
 
 # 3. Run clean control + 12 hostile restamped/structural lie probes (works on chmod 0555/0444 read-only copies)
-/usr/bin/python3 -I scripts/verify_voi_bench.py --self-test-lies
+/usr/bin/python3 -I scripts/verify_voi_bench.py --self-test-lies --json
 
 # 4. Run full zero-mock unit test suite
 /usr/bin/python3 -I tests/test_voi_bench.py
 
-# 5. Replay your own CSV from the command line
+# 5. Replay your own CSV from the command line (exit codes: 0 PASS, 1 FAIL, 2 USAGE)
 /usr/bin/python3 -I scripts/replay_voi.py --print-csv-template > /tmp/sample.csv
-/usr/bin/python3 -I scripts/replay_voi.py --csv /tmp/sample.csv --l-esc 120 --c-fp 15 --alpha 0.5
+/usr/bin/python3 -I scripts/replay_voi.py --csv /tmp/sample.csv --l-esc 120 --c-fp 15 --alpha 0.5 --json
 ```
 
 ## Interactive Browser Viewer
