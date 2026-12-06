@@ -1,0 +1,5009 @@
+{
+  "certifies_zero_unknowns": false,
+  "datasets": {
+    "dataset_a_pytest_ci": {
+      "certifies_zero_unknowns": false,
+      "dataset_id": "dataset_a_pytest_ci",
+      "default_assumptions": {
+        "alert_fatigue_alpha": 0.0,
+        "cost_unit": "minutes",
+        "escaped_defect_cost_L_esc": 120.0,
+        "false_alarm_cost_C_fp": 15.0,
+        "gate_cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+        "primary_gate": "build (ubuntu-py310-xdist)"
+      },
+      "evaluated_at_defaults": {
+        "gates": [
+          {
+            "gate": "build (doctesting)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.65119,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.65119,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.65119,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (macos-py310)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.702183,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.702183,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.702183,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.702183,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.702183,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 2.702183,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 45.396667,
+                  "delta_cost": -4.440675,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 45.396667,
+                  "delta_cost": -4.440675,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 45.396667,
+                  "delta_cost": -4.440675,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 45.396667,
+                  "delta_cost": -4.440675,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 45.396667,
+                  "delta_cost": -4.440675,
+                  "tpr_eff": 0.625
+                }
+              ],
+              "breakeven_L_esc": 45.396667,
+              "delta_cost": -4.440675,
+              "expected_avoided_loss": 7.142857,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.625
+            }
+          },
+          {
+            "gate": "build (macos-py312)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.462103,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.462103,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.462103,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.462103,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.462103,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 2.462103,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 41.363333,
+                  "delta_cost": -4.680754,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 41.363333,
+                  "delta_cost": -4.680754,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 41.363333,
+                  "delta_cost": -4.680754,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 41.363333,
+                  "delta_cost": -4.680754,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 41.363333,
+                  "delta_cost": -4.680754,
+                  "tpr_eff": 0.625
+                }
+              ],
+              "breakeven_L_esc": 41.363333,
+              "delta_cost": -4.680754,
+              "expected_avoided_loss": 7.142857,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.625
+            }
+          },
+          {
+            "gate": "build (macos-py313)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.461905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.461905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.461905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.461905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.461905,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 2.461905,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 68.933333,
+                  "delta_cost": -1.82381,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 68.933333,
+                  "delta_cost": -1.82381,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 68.933333,
+                  "delta_cost": -1.82381,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 68.933333,
+                  "delta_cost": -1.82381,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 68.933333,
+                  "delta_cost": -1.82381,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 68.933333,
+              "delta_cost": -1.82381,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (macos-py314)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.593849,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.593849,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.593849,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.593849,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.593849,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 2.593849,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 72.627778,
+                  "delta_cost": -1.691865,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 72.627778,
+                  "delta_cost": -1.691865,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 72.627778,
+                  "delta_cost": -1.691865,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 72.627778,
+                  "delta_cost": -1.691865,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 72.627778,
+                  "delta_cost": -1.691865,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 72.627778,
+              "delta_cost": -1.691865,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (macos-py315)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.622817,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.622817,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.622817,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.622817,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.622817,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 2.622817,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 73.438889,
+                  "delta_cost": -1.662897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 73.438889,
+                  "delta_cost": -1.662897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 73.438889,
+                  "delta_cost": -1.662897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 73.438889,
+                  "delta_cost": -1.662897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 73.438889,
+                  "delta_cost": -1.662897,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 73.438889,
+              "delta_cost": -1.662897,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (plugins)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.598214,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.598214,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.598214,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.598214,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.598214,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.598214,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 50.25,
+                  "delta_cost": -0.830357,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 50.25,
+                  "delta_cost": -0.830357,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 50.25,
+                  "delta_cost": -0.830357,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 50.25,
+                  "delta_cost": -0.830357,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 50.25,
+                  "delta_cost": -0.830357,
+                  "tpr_eff": 0.125
+                }
+              ],
+              "breakeven_L_esc": 50.25,
+              "delta_cost": -0.830357,
+              "expected_avoided_loss": 1.428571,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.125
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-freeze)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.654563,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.654563,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.654563,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-lsof-numpy-pexpect)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.579167,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.579167,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.579167,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.579167,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.579167,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 9.579167,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 160.93,
+                  "delta_cost": 2.43631,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 160.93,
+                  "delta_cost": 2.43631,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 160.93,
+                  "delta_cost": 2.43631,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 160.93,
+                  "delta_cost": 2.43631,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 160.93,
+                  "delta_cost": 2.43631,
+                  "tpr_eff": 0.625
+                }
+              ],
+              "breakeven_L_esc": 160.93,
+              "delta_cost": 2.43631,
+              "expected_avoided_loss": 7.142857,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.625
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-pluggy)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.286905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.286905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.286905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.286905,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 2.286905,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 2.286905,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.178571,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_and_noisy_fpr",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 38.42,
+                  "delta_cost": -4.855952,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 41.621667,
+                  "delta_cost": -4.306502,
+                  "tpr_eff": 0.576923
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 44.823333,
+                  "delta_cost": -3.835544,
+                  "tpr_eff": 0.535714
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 51.226667,
+                  "delta_cost": -3.070238,
+                  "tpr_eff": 0.46875
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 64.033333,
+                  "delta_cost": -1.99881,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 38.42,
+              "delta_cost": -4.855952,
+              "expected_avoided_loss": 7.142857,
+              "false_alarm_cost_term": 0.178571,
+              "tpr_eff": 0.625
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-unittest-asynctest)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.730754,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.730754,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.730754,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-unittest-twisted24)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.831944,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.831944,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.831944,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-unittest-twisted25)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.793452,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.793452,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.793452,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (ubuntu-py310-xdist)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                }
+              ],
+              "breakeven_L_esc": 25.164286,
+              "delta_cost": -7.902976,
+              "expected_avoided_loss": 10.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.875
+            },
+            "regime": "regime_1_clear_win",
+            "regime_reason": "net_cost_reduction",
+            "role": "primary_gate_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 25.164286,
+                  "delta_cost": -7.902976,
+                  "tpr_eff": 0.875
+                }
+              ],
+              "breakeven_L_esc": 25.164286,
+              "delta_cost": -7.902976,
+              "expected_avoided_loss": 10.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.875
+            }
+          },
+          {
+            "gate": "build (ubuntu-py311)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.09127,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.09127,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.09127,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.09127,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.09127,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 7.09127,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 119.133333,
+                  "delta_cost": -0.051587,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 119.133333,
+                  "delta_cost": -0.051587,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 119.133333,
+                  "delta_cost": -0.051587,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 119.133333,
+                  "delta_cost": -0.051587,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 119.133333,
+                  "delta_cost": -0.051587,
+                  "tpr_eff": 0.625
+                }
+              ],
+              "breakeven_L_esc": 119.133333,
+              "delta_cost": -0.051587,
+              "expected_avoided_loss": 7.142857,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.625
+            }
+          },
+          {
+            "gate": "build (ubuntu-py312)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.821429,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.821429,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.821429,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.821429,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.821429,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 7.821429,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 131.4,
+                  "delta_cost": 0.678571,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 131.4,
+                  "delta_cost": 0.678571,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 131.4,
+                  "delta_cost": 0.678571,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 131.4,
+                  "delta_cost": 0.678571,
+                  "tpr_eff": 0.625
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 131.4,
+                  "delta_cost": 0.678571,
+                  "tpr_eff": 0.625
+                }
+              ],
+              "breakeven_L_esc": 131.4,
+              "delta_cost": 0.678571,
+              "expected_avoided_loss": 7.142857,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.625
+            }
+          },
+          {
+            "gate": "build (ubuntu-py313-pexpect)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.042857,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.042857,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.042857,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.042857,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.042857,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 7.042857,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 197.2,
+                  "delta_cost": 2.757143,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 197.2,
+                  "delta_cost": 2.757143,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 197.2,
+                  "delta_cost": 2.757143,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 197.2,
+                  "delta_cost": 2.757143,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 197.2,
+                  "delta_cost": 2.757143,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 197.2,
+              "delta_cost": 2.757143,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (ubuntu-py314)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.325397,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.325397,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.325397,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.325397,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.325397,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 7.325397,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 205.111111,
+                  "delta_cost": 3.039683,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 205.111111,
+                  "delta_cost": 3.039683,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 205.111111,
+                  "delta_cost": 3.039683,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 205.111111,
+                  "delta_cost": 3.039683,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 205.111111,
+                  "delta_cost": 3.039683,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 205.111111,
+              "delta_cost": 3.039683,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (ubuntu-py315)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.442659,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.442659,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.442659,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.442659,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 7.442659,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 7.442659,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 208.394444,
+                  "delta_cost": 3.156944,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 208.394444,
+                  "delta_cost": 3.156944,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 208.394444,
+                  "delta_cost": 3.156944,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 208.394444,
+                  "delta_cost": 3.156944,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 208.394444,
+                  "delta_cost": 3.156944,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 208.394444,
+              "delta_cost": 3.156944,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (ubuntu-pypy3-xdist)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 459.483333,
+                  "delta_cost": 4.041468,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 459.483333,
+                  "delta_cost": 4.041468,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 459.483333,
+                  "delta_cost": 4.041468,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 459.483333,
+                  "delta_cost": 4.041468,
+                  "tpr_eff": 0.125
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 459.483333,
+                  "delta_cost": 4.041468,
+                  "tpr_eff": 0.125
+                }
+              ],
+              "breakeven_L_esc": 459.483333,
+              "delta_cost": 4.041468,
+              "expected_avoided_loss": 1.428571,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.125
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "below_breakeven_threshold",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 76.580556,
+                  "delta_cost": -3.101389,
+                  "tpr_eff": 0.75
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 76.580556,
+                  "delta_cost": -3.101389,
+                  "tpr_eff": 0.75
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 76.580556,
+                  "delta_cost": -3.101389,
+                  "tpr_eff": 0.75
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 76.580556,
+                  "delta_cost": -3.101389,
+                  "tpr_eff": 0.75
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 76.580556,
+                  "delta_cost": -3.101389,
+                  "tpr_eff": 0.75
+                }
+              ],
+              "breakeven_L_esc": 76.580556,
+              "delta_cost": -3.101389,
+              "expected_avoided_loss": 8.571429,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.75
+            }
+          },
+          {
+            "gate": "build (windows-py310-pluggy)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.860119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.860119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.860119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.860119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.860119,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 3.860119,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 162.125,
+                  "delta_cost": 1.002976,
+                  "tpr_eff": 0.25
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 162.125,
+                  "delta_cost": 1.002976,
+                  "tpr_eff": 0.25
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 162.125,
+                  "delta_cost": 1.002976,
+                  "tpr_eff": 0.25
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 162.125,
+                  "delta_cost": 1.002976,
+                  "tpr_eff": 0.25
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 162.125,
+                  "delta_cost": 1.002976,
+                  "tpr_eff": 0.25
+                }
+              ],
+              "breakeven_L_esc": 162.125,
+              "delta_cost": 1.002976,
+              "expected_avoided_loss": 2.857143,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.25
+            }
+          },
+          {
+            "gate": "build (windows-py310-unittest-asynctest)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 1.960714,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.960714,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 1.960714,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (windows-py310-unittest-twisted24)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 1.90377,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.90377,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 1.90377,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (windows-py310-unittest-twisted25)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 1.881349,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 1.881349,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 1.881349,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          },
+          {
+            "gate": "build (windows-py310-xdist)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.768452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.768452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.768452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.768452,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 3.768452,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 3.768452,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 105.516667,
+                  "delta_cost": -0.517262,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 105.516667,
+                  "delta_cost": -0.517262,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 105.516667,
+                  "delta_cost": -0.517262,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 105.516667,
+                  "delta_cost": -0.517262,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 105.516667,
+                  "delta_cost": -0.517262,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 105.516667,
+              "delta_cost": -0.517262,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (windows-py311)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.490079,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.490079,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.490079,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.490079,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.490079,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 6.490079,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 181.722222,
+                  "delta_cost": 2.204365,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 181.722222,
+                  "delta_cost": 2.204365,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 181.722222,
+                  "delta_cost": 2.204365,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 181.722222,
+                  "delta_cost": 2.204365,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 181.722222,
+                  "delta_cost": 2.204365,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 181.722222,
+              "delta_cost": 2.204365,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (windows-py312)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.123611,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.123611,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.123611,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.123611,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 6.123611,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 6.123611,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 171.461111,
+                  "delta_cost": 1.837897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 171.461111,
+                  "delta_cost": 1.837897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 171.461111,
+                  "delta_cost": 1.837897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 171.461111,
+                  "delta_cost": 1.837897,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 171.461111,
+                  "delta_cost": 1.837897,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 171.461111,
+              "delta_cost": 1.837897,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (windows-py313)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.808929,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.808929,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.808929,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.808929,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.808929,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 5.808929,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 162.65,
+                  "delta_cost": 1.523214,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 162.65,
+                  "delta_cost": 1.523214,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 162.65,
+                  "delta_cost": 1.523214,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 162.65,
+                  "delta_cost": 1.523214,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 162.65,
+                  "delta_cost": 1.523214,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 162.65,
+              "delta_cost": 1.523214,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (windows-py314)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.886111,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.886111,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.886111,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.886111,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.886111,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 9.886111,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 276.811111,
+                  "delta_cost": 5.600397,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 276.811111,
+                  "delta_cost": 5.600397,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 276.811111,
+                  "delta_cost": 5.600397,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 276.811111,
+                  "delta_cost": 5.600397,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 276.811111,
+                  "delta_cost": 5.600397,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 276.811111,
+              "delta_cost": 5.600397,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "build (windows-py315)",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.981746,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.981746,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.981746,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.981746,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 5.981746,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 5.981746,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 167.488889,
+                  "delta_cost": 1.696032,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 167.488889,
+                  "delta_cost": 1.696032,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 167.488889,
+                  "delta_cost": 1.696032,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 167.488889,
+                  "delta_cost": 1.696032,
+                  "tpr_eff": 0.375
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 167.488889,
+                  "delta_cost": 1.696032,
+                  "tpr_eff": 0.375
+                }
+              ],
+              "breakeven_L_esc": 167.488889,
+              "delta_cost": 1.696032,
+              "expected_avoided_loss": 4.285714,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.375
+            }
+          },
+          {
+            "gate": "package",
+            "marginal_after_primary": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.40119,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_zero_marginal_lift",
+            "role": "candidate_gate_g2_after_g1",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 0.40119,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 0.40119,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.0
+            }
+          }
+        ],
+        "regime_1_clear_win_gates": [
+          "build (ubuntu-py310-xdist)"
+        ],
+        "regime_2_net_drag_gates": [
+          "build (doctesting)",
+          "build (macos-py310)",
+          "build (macos-py312)",
+          "build (macos-py313)",
+          "build (macos-py314)",
+          "build (macos-py315)",
+          "build (plugins)",
+          "build (ubuntu-py310-freeze)",
+          "build (ubuntu-py310-lsof-numpy-pexpect)",
+          "build (ubuntu-py310-pluggy)",
+          "build (ubuntu-py310-unittest-asynctest)",
+          "build (ubuntu-py310-unittest-twisted24)",
+          "build (ubuntu-py310-unittest-twisted25)",
+          "build (ubuntu-py311)",
+          "build (ubuntu-py312)",
+          "build (ubuntu-py313-pexpect)",
+          "build (ubuntu-py314)",
+          "build (ubuntu-py315)",
+          "build (ubuntu-pypy3-xdist)",
+          "build (windows-py310-pluggy)",
+          "build (windows-py310-unittest-asynctest)",
+          "build (windows-py310-unittest-twisted24)",
+          "build (windows-py310-unittest-twisted25)",
+          "build (windows-py310-xdist)",
+          "build (windows-py311)",
+          "build (windows-py312)",
+          "build (windows-py313)",
+          "build (windows-py314)",
+          "build (windows-py315)",
+          "package"
+        ],
+        "regime_counts": {
+          "regime_1_clear_win": 1,
+          "regime_2_net_drag": 30,
+          "regime_3_missed_escapes_examples": 8
+        }
+      },
+      "measured_facts": {
+        "base_defect_rate_p": 0.095238,
+        "false_alarm_examples": [
+          {
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47587768017/job/145985703251",
+            "gate": "build (ubuntu-py310-pluggy)",
+            "head_branch": "update-plugin-list/patch-bdb13e95c",
+            "run_id": "47587768017"
+          }
+        ],
+        "gates": [
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (doctesting)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.65119,
+            "mean_duration_seconds": 39.071429,
+            "median_cost_minutes": 0.641667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 3,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (macos-py310)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 2.702183,
+            "mean_duration_seconds": 162.130952,
+            "median_cost_minutes": 2.75,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 5,
+            "tpr": 0.625
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 3,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (macos-py312)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 2.462103,
+            "mean_duration_seconds": 147.72619,
+            "median_cost_minutes": 2.5,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 5,
+            "tpr": 0.625
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (macos-py313)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 2.461905,
+            "mean_duration_seconds": 147.714286,
+            "median_cost_minutes": 2.55,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (macos-py314)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 2.593849,
+            "mean_duration_seconds": 155.630952,
+            "median_cost_minutes": 2.833333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (macos-py315)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 2.622817,
+            "mean_duration_seconds": 157.369048,
+            "median_cost_minutes": 2.741667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 7,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (plugins)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.598214,
+            "mean_duration_seconds": 35.892857,
+            "median_cost_minutes": 0.591667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 1,
+            "tpr": 0.125
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py310-freeze)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.654563,
+            "mean_duration_seconds": 39.27381,
+            "median_cost_minutes": 0.65,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 3,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py310-lsof-numpy-pexpect)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 9.579167,
+            "mean_duration_seconds": 574.75,
+            "median_cost_minutes": 9.633333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 5,
+            "tpr": 0.625
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.166667,
+            "fn": 3,
+            "fp": 1,
+            "fpr": 0.013158,
+            "gate": "build (ubuntu-py310-pluggy)",
+            "incremental_delta_fpr_after_primary": 0.013158,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 1,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 2.108333,
+            "mean_duration_seconds": 126.5,
+            "median_cost_minutes": 2.066667,
+            "n_runs_observed": 84,
+            "tn": 75,
+            "tp": 5,
+            "tpr": 0.625
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py310-unittest-asynctest)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.730754,
+            "mean_duration_seconds": 43.845238,
+            "median_cost_minutes": 0.733333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py310-unittest-twisted24)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.831944,
+            "mean_duration_seconds": 49.916667,
+            "median_cost_minutes": 0.808333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py310-unittest-twisted25)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.793452,
+            "mean_duration_seconds": 47.607143,
+            "median_cost_minutes": 0.783333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": null,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 1,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py310-xdist)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.875,
+            "is_default_primary": true,
+            "marginal_new_fp_after_primary": null,
+            "marginal_new_tp_after_primary": null,
+            "mean_cost_minutes": 2.097024,
+            "mean_duration_seconds": 125.821429,
+            "median_cost_minutes": 2.041667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 7,
+            "tpr": 0.875
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 3,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py311)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 7.09127,
+            "mean_duration_seconds": 425.47619,
+            "median_cost_minutes": 7.016667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 5,
+            "tpr": 0.625
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 3,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py312)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 7.821429,
+            "mean_duration_seconds": 469.285714,
+            "median_cost_minutes": 7.741667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 5,
+            "tpr": 0.625
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py313-pexpect)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 7.042857,
+            "mean_duration_seconds": 422.571429,
+            "median_cost_minutes": 7.05,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py314)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 7.325397,
+            "mean_duration_seconds": 439.52381,
+            "median_cost_minutes": 7.3,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-py315)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 7.442659,
+            "mean_duration_seconds": 446.559524,
+            "median_cost_minutes": 7.475,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 1.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 2,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (ubuntu-pypy3-xdist)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.125,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 1,
+            "mean_cost_minutes": 5.47004,
+            "mean_duration_seconds": 328.202381,
+            "median_cost_minutes": 5.325,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 6,
+            "tpr": 0.75
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 6,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py310-pluggy)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 3.860119,
+            "mean_duration_seconds": 231.607143,
+            "median_cost_minutes": 3.891667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 2,
+            "tpr": 0.25
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py310-unittest-asynctest)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 1.960714,
+            "mean_duration_seconds": 117.642857,
+            "median_cost_minutes": 1.958333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py310-unittest-twisted24)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 1.90377,
+            "mean_duration_seconds": 114.22619,
+            "median_cost_minutes": 1.95,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py310-unittest-twisted25)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 1.881349,
+            "mean_duration_seconds": 112.880952,
+            "median_cost_minutes": 1.966667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py310-xdist)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 3.768452,
+            "mean_duration_seconds": 226.107143,
+            "median_cost_minutes": 3.9,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py311)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 6.490079,
+            "mean_duration_seconds": 389.404762,
+            "median_cost_minutes": 6.808333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py312)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 6.123611,
+            "mean_duration_seconds": 367.416667,
+            "median_cost_minutes": 6.383333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py313)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 5.808929,
+            "mean_duration_seconds": 348.535714,
+            "median_cost_minutes": 5.808333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py314)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 9.886111,
+            "mean_duration_seconds": 593.166667,
+            "median_cost_minutes": 10.308333,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 5,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "build (windows-py315)",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 5.981746,
+            "mean_duration_seconds": 358.904762,
+            "median_cost_minutes": 6.091667,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 3,
+            "tpr": 0.375
+          },
+          {
+            "conditional_tpr_given_primary_pass": 0.0,
+            "cost_source": "measured_wall_clock_minutes_from_raw_github_actions_timestamps",
+            "fdr": 0.0,
+            "fn": 8,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "package",
+            "incremental_delta_fpr_after_primary": 0.0,
+            "incremental_delta_tpr_after_primary": 0.0,
+            "is_default_primary": false,
+            "marginal_new_fp_after_primary": 0,
+            "marginal_new_tp_after_primary": 0,
+            "mean_cost_minutes": 0.40119,
+            "mean_duration_seconds": 24.071429,
+            "median_cost_minutes": 0.375,
+            "n_runs_observed": 84,
+            "tn": 76,
+            "tp": 0,
+            "tpr": 0.0
+          }
+        ],
+        "n_clean_runs": 76,
+        "n_defective_runs": 8,
+        "n_gates": 31,
+        "n_runs": 84,
+        "per_run_outcomes": [
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46370630662/job/141691252268",
+            "failed_gates": [],
+            "head_branch": "fix/4389-capture-encoding",
+            "head_sha": "0725d4766c4617d61f167065f903a6292f8fb3e1",
+            "run_id": "46370630662"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46373742338/job/141702041353",
+            "failed_gates": [],
+            "head_branch": "fix/4389-capture-encoding",
+            "head_sha": "b5371bcebb65169e53de755c2605bd9ab8db09f7",
+            "run_id": "46373742338"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46375412350/job/141706346770",
+            "failed_gates": [],
+            "head_branch": "bugfix/subtests/makereport-parent-failure-leak",
+            "head_sha": "3a58313f1d2f69376902eab58fec5356bcabafdf",
+            "run_id": "46375412350"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46393771168/job/141768831801",
+            "failed_gates": [],
+            "head_branch": "improve-15487-path-case-diagnostic",
+            "head_sha": "8ea25c315344251f0aab30d79fdfa6e75526c0da",
+            "run_id": "46393771168"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46401753781/job/141796775650",
+            "failed_gates": [],
+            "head_branch": "fix/8096-invalid-W-filter-hint",
+            "head_sha": "ff8c79ac4716da6b3ca3be463f374f4969f84113",
+            "run_id": "46401753781"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46404405260/job/141805088800",
+            "failed_gates": [],
+            "head_branch": "fix/8096-invalid-W-filter-hint",
+            "head_sha": "60a21085bda721cd0d70eb5749aab24d6fcd837c",
+            "run_id": "46404405260"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46405101525/job/141809217854",
+            "failed_gates": [],
+            "head_branch": "skip_to_import_type_fix",
+            "head_sha": "34cf6133374f666cc7d1415611fe935bf7865d87",
+            "run_id": "46405101525"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46415565794/job/141844557682",
+            "failed_gates": [],
+            "head_branch": "docs-6399-collection-paths",
+            "head_sha": "276c8b417a3b7886bba6c01faf4310d25e08cba4",
+            "run_id": "46415565794"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46435642631/job/141913984741",
+            "failed_gates": [],
+            "head_branch": "fix/4497-runxfail-empty-params",
+            "head_sha": "d8e36610f84e0546711df57198b7000b50e0365a",
+            "run_id": "46435642631"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46438742807/job/141926792429",
+            "failed_gates": [],
+            "head_branch": "fix/4497-runxfail-empty-params",
+            "head_sha": "377c3e18eb4d0c45ff9c03b871d33dc2bf2685a9",
+            "run_id": "46438742807"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46447431664/job/141955439804",
+            "failed_gates": [],
+            "head_branch": "tb-multiline-carets",
+            "head_sha": "ae02bf6db641040d9949f56a2b575b055eb239a7",
+            "run_id": "46447431664"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46457147168/job/141991365296",
+            "failed_gates": [],
+            "head_branch": "fix/4497-runxfail-empty-params",
+            "head_sha": "34f98855f4ceb92d8eaa896c5f634e5dde050b23",
+            "run_id": "46457147168"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46458063296/job/141995844521",
+            "failed_gates": [],
+            "head_branch": "warn-pytest-plugins-in-test-module",
+            "head_sha": "bf0b5d5bcddd3152b5d8793879bd9b0d6b0637f6",
+            "run_id": "46458063296"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46463777910/job/142014275428",
+            "failed_gates": [],
+            "head_branch": "short-summary-error-phase",
+            "head_sha": "d012c664c54a0fc1d38847ca20de16881dc10820",
+            "run_id": "46463777910"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46491229431/job/142114761425",
+            "failed_gates": [],
+            "head_branch": "fix-bytes-parametrize-id-escaping-15473",
+            "head_sha": "1d3cc9f062501fb2dad32e3e0025ef3b340ec7cf",
+            "run_id": "46491229431"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46492147884/job/142119293206",
+            "failed_gates": [],
+            "head_branch": "fix-subtests-parent-failure-leak-15509",
+            "head_sha": "5fc7cc86816d3546200dfb2468449ad9fac75739",
+            "run_id": "46492147884"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46517828872/job/142220783599",
+            "failed_gates": [],
+            "head_branch": "pre-commit-ci-update-config",
+            "head_sha": "bf9abdc94edaa4d643337a139fd889860a21d713",
+            "run_id": "46517828872"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46527359845/job/142241458182",
+            "failed_gates": [
+              "build (ubuntu-pypy3-xdist)"
+            ],
+            "head_branch": "fix-13198-where-explanation",
+            "head_sha": "ded72db3f95e0843734936bf30689b2aef2aa9bc",
+            "run_id": "46527359845"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46530451845/job/142248755348",
+            "failed_gates": [],
+            "head_branch": "pre-commit-ci-update-config",
+            "head_sha": "8f91a8e09552ad5f7cca34dad18f0e2e3c61d39e",
+            "run_id": "46530451845"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46532234641/job/142255560736",
+            "failed_gates": [],
+            "head_branch": "main",
+            "head_sha": "f0b067d1921ab1fcb96aa484aa9ce0574e1fe8c0",
+            "run_id": "46532234641"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46572816407/job/142392559212",
+            "failed_gates": [
+              "build (macos-py310)",
+              "build (macos-py312)",
+              "build (ubuntu-py310-lsof-numpy-pexpect)",
+              "build (ubuntu-py310-pluggy)",
+              "build (ubuntu-py310-xdist)",
+              "build (ubuntu-py311)",
+              "build (ubuntu-py312)",
+              "build (ubuntu-pypy3-xdist)"
+            ],
+            "head_branch": "fix-pytester-popen-env",
+            "head_sha": "8ade2c7315d0803e7b81fc4e81bfcc46cfa5e8e2",
+            "run_id": "46572816407"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46574865491/job/142398696651",
+            "failed_gates": [
+              "build (macos-py310)",
+              "build (macos-py312)",
+              "build (ubuntu-py310-lsof-numpy-pexpect)",
+              "build (ubuntu-py310-pluggy)",
+              "build (ubuntu-py310-xdist)",
+              "build (ubuntu-py311)",
+              "build (ubuntu-py312)",
+              "build (ubuntu-pypy3-xdist)"
+            ],
+            "head_branch": "fix-pytester-popen-env",
+            "head_sha": "0a09a25ca13921a9986ffb35f4b538854f61ab8e",
+            "run_id": "46574865491"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46579815651/job/142416227487",
+            "failed_gates": [],
+            "head_branch": "fix-pytester-popen-env",
+            "head_sha": "2eeae1b793d9a734f90f6c92b390d8d228805c08",
+            "run_id": "46579815651"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46583868146/job/142429825078",
+            "failed_gates": [],
+            "head_branch": "fix/issue-15509",
+            "head_sha": "1f638b861a35ca5030f53d358b09332d7a85a8a0",
+            "run_id": "46583868146"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46590906885/job/142453420181",
+            "failed_gates": [],
+            "head_branch": "fix/issue-15509",
+            "head_sha": "1f638b861a35ca5030f53d358b09332d7a85a8a0",
+            "run_id": "46590906885"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46616240703/job/142540487331",
+            "failed_gates": [],
+            "head_branch": "fix/issue-15509",
+            "head_sha": "d738e06fb95f72c0f9a43008f47f37f3ffb49ccc",
+            "run_id": "46616240703"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46695109893/job/142821204424",
+            "failed_gates": [],
+            "head_branch": "fix-13198-where-explanation",
+            "head_sha": "d17a3e20567efd7a85659a0e352f0a152bffb4da",
+            "run_id": "46695109893"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46706036505/job/142859464598",
+            "failed_gates": [],
+            "head_branch": "feat/temproot-option",
+            "head_sha": "ff01b2ec1282ee883dca56ffec98f4be3c81202b",
+            "run_id": "46706036505"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46712588634/job/142882396072",
+            "failed_gates": [],
+            "head_branch": "feat/temproot-option",
+            "head_sha": "082a80a49fadc421db484902edf2be355244ae62",
+            "run_id": "46712588634"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46761496985/job/143058128966",
+            "failed_gates": [],
+            "head_branch": "fix-13198-where-explanation",
+            "head_sha": "531ddcb4736ed1884579913571d3a4d23b87c732",
+            "run_id": "46761496985"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46803040988/job/143198361506",
+            "failed_gates": [],
+            "head_branch": "fix-skipif-unexpected-kwargs",
+            "head_sha": "dd810ae86dc2e85e024790072dae1b2db13e524f",
+            "run_id": "46803040988"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46825060663/job/143272557638",
+            "failed_gates": [],
+            "head_branch": "claude/project-thread-72afyh",
+            "head_sha": "fd3d3e3015c9b9f20a60be60d7903b59bfc33ce4",
+            "run_id": "46825060663"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46828568150/job/143284646246",
+            "failed_gates": [],
+            "head_branch": "claude/project-thread-72afyh",
+            "head_sha": "5966158550793b4af84428b208cc6ec3f0b869f8",
+            "run_id": "46828568150"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46895505617/job/143518212766",
+            "failed_gates": [
+              "build (macos-py310)",
+              "build (macos-py312)",
+              "build (macos-py313)",
+              "build (macos-py314)",
+              "build (macos-py315)",
+              "build (plugins)",
+              "build (ubuntu-py310-lsof-numpy-pexpect)",
+              "build (ubuntu-py310-pluggy)",
+              "build (ubuntu-py310-xdist)",
+              "build (ubuntu-py311)",
+              "build (ubuntu-py312)",
+              "build (ubuntu-py313-pexpect)",
+              "build (ubuntu-py314)",
+              "build (ubuntu-py315)",
+              "build (ubuntu-pypy3-xdist)",
+              "build (windows-py310-pluggy)",
+              "build (windows-py310-xdist)",
+              "build (windows-py311)",
+              "build (windows-py312)",
+              "build (windows-py313)",
+              "build (windows-py314)",
+              "build (windows-py315)"
+            ],
+            "head_branch": "fix/8031-runtime-final",
+            "head_sha": "e20da1f2506f29227e85c944a98e274a77f5bc16",
+            "run_id": "46895505617"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46905143832/job/143552248447",
+            "failed_gates": [],
+            "head_branch": "quiet-progress-13224",
+            "head_sha": "12d6a6ef8a6dd1df1199012239604c18cabd4ceb",
+            "run_id": "46905143832"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46908139285/job/143564811178",
+            "failed_gates": [],
+            "head_branch": "fix/pdb-exception-group-leaf",
+            "head_sha": "e3a606e2e0f15f25ecc3c735b4cc60a7ff64a82a",
+            "run_id": "46908139285"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46914930360/job/143589067138",
+            "failed_gates": [
+              "build (ubuntu-py310-xdist)"
+            ],
+            "head_branch": "fix/pdb-exception-group-leaf",
+            "head_sha": "e3a606e2e0f15f25ecc3c735b4cc60a7ff64a82a",
+            "run_id": "46914930360"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46929779042/job/143641472788",
+            "failed_gates": [],
+            "head_branch": "fix/8031-runtime-final",
+            "head_sha": "0c288d1ee0a145d23ca0f5fb2cb374bebe668729",
+            "run_id": "46929779042"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46941131561/job/143683927838",
+            "failed_gates": [],
+            "head_branch": "docs/fix-xdist-worker-count-example",
+            "head_sha": "e3de0fc2b8e3ba2e591cc17a77cf31ab7a349ec2",
+            "run_id": "46941131561"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46991195430/job/143865246026",
+            "failed_gates": [],
+            "head_branch": "fix-9825-resourcewarning-delayed",
+            "head_sha": "07bcce651e14b3ac3e4fc6203321710841f622fb",
+            "run_id": "46991195430"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46993019553/job/143871267199",
+            "failed_gates": [],
+            "head_branch": "fix-4482-load-initial-conftests",
+            "head_sha": "9e41153be68b8b554b9cec655e5ddf8697bd3a27",
+            "run_id": "46993019553"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46999465580/job/143893391592",
+            "failed_gates": [],
+            "head_branch": "fix-4482-load-initial-conftests",
+            "head_sha": "9e41153be68b8b554b9cec655e5ddf8697bd3a27",
+            "run_id": "46999465580"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47041207682/job/144034525848",
+            "failed_gates": [],
+            "head_branch": "issue-9121-discarded-expressions",
+            "head_sha": "0c8ba80afd1dcd8e2e30908a97671552c142a815",
+            "run_id": "47041207682"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47044085337/job/144043597312",
+            "failed_gates": [],
+            "head_branch": "fix-11514-conflicting-options",
+            "head_sha": "56cb8c94a543c78433812e373aa64db605676c01",
+            "run_id": "47044085337"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47049980546/job/144064276391",
+            "failed_gates": [],
+            "head_branch": "fix/teardown-base-exception-group",
+            "head_sha": "456b9b5338a9384ad1dbf8fdc2d018a586a1392d",
+            "run_id": "47049980546"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47052584514/job/144073356296",
+            "failed_gates": [],
+            "head_branch": "codex/pdb-test-11411",
+            "head_sha": "e83a78430e614b83df42807b3a8bbdb6348fad6a",
+            "run_id": "47052584514"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47066988671/job/144122465018",
+            "failed_gates": [],
+            "head_branch": "fix/issue-15509",
+            "head_sha": "c07e17b61d2fef182a5586149c4b01761cd7c632",
+            "run_id": "47066988671"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47098393644/job/144232014307",
+            "failed_gates": [],
+            "head_branch": "opensuse-instructions",
+            "head_sha": "1e4222589ca2c9f2e75c47cd5b842ee307c51f4f",
+            "run_id": "47098393644"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47101881042/job/144244972192",
+            "failed_gates": [],
+            "head_branch": "fix/mktemp-reject-absolute-basename",
+            "head_sha": "ddd0006a05fbd1bdc6f5afd2991fb85351b4f79e",
+            "run_id": "47101881042"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47115324218/job/144291818301",
+            "failed_gates": [],
+            "head_branch": "fix-10264-summary-truncation",
+            "head_sha": "ab094bd68b19f2ae526756f587d9bcb27dd886b8",
+            "run_id": "47115324218"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47252822828/job/144777436784",
+            "failed_gates": [],
+            "head_branch": "fix/issue-15509",
+            "head_sha": "ad84c24d61ca071dd216f13ddc3c518a1dbda756",
+            "run_id": "47252822828"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47281420367/job/144872822980",
+            "failed_gates": [
+              "build (macos-py310)",
+              "build (macos-py312)",
+              "build (macos-py313)",
+              "build (macos-py314)",
+              "build (macos-py315)",
+              "build (ubuntu-py310-lsof-numpy-pexpect)",
+              "build (ubuntu-py310-pluggy)",
+              "build (ubuntu-py310-xdist)",
+              "build (ubuntu-py311)",
+              "build (ubuntu-py312)",
+              "build (ubuntu-py313-pexpect)",
+              "build (ubuntu-py314)",
+              "build (ubuntu-py315)",
+              "build (ubuntu-pypy3-xdist)",
+              "build (windows-py310-pluggy)",
+              "build (windows-py310-xdist)",
+              "build (windows-py311)",
+              "build (windows-py312)",
+              "build (windows-py313)",
+              "build (windows-py314)",
+              "build (windows-py315)"
+            ],
+            "head_branch": "fix/assertion-summary-terminal-width",
+            "head_sha": "da114f33e801a4dd49ebe15896354b2b4a0c636e",
+            "run_id": "47281420367"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47287730989/job/144893481387",
+            "failed_gates": [],
+            "head_branch": "fix/pytester-stdin-pipe",
+            "head_sha": "f095e5c280b7fc1347cf77ae326e0d38a99b32a0",
+            "run_id": "47287730989"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47345266013/job/145089874601",
+            "failed_gates": [],
+            "head_branch": "warn-cmdline-main-systemexit",
+            "head_sha": "dcc57cae12da36498ea0612bc8629f3dc7b8fc5a",
+            "run_id": "47345266013"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47358720970/job/145137985160",
+            "failed_gates": [],
+            "head_branch": "fix-8654-xdist-xml-attribute",
+            "head_sha": "c83328d4d8c6b2ab7497f390db7791c6706ccdc0",
+            "run_id": "47358720970"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47363068204/job/145152438319",
+            "failed_gates": [],
+            "head_branch": "docs/outcome-exception-baseexception",
+            "head_sha": "d20ffc64b14ef89e813bd30628684b4c9695155b",
+            "run_id": "47363068204"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47416107869/job/145339989230",
+            "failed_gates": [
+              "build (ubuntu-py310-pluggy)",
+              "build (ubuntu-py310-xdist)"
+            ],
+            "head_branch": "contrib/pytest-15531-terminal-width",
+            "head_sha": "65050d4e222454c2e174fa922d553e5e4cf71aae",
+            "run_id": "47416107869"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47426662170/job/145375874769",
+            "failed_gates": [],
+            "head_branch": "fix-9007-runpy-get-code",
+            "head_sha": "670ef4df32dc865c61703fdaf586685632ab214b",
+            "run_id": "47426662170"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47432126317/job/145394151449",
+            "failed_gates": [],
+            "head_branch": "tate/help-group-filtering",
+            "head_sha": "28d8a945b2b717192078a49dab0884098be28b24",
+            "run_id": "47432126317"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47433877818/job/145401309782",
+            "failed_gates": [],
+            "head_branch": "issue-10704-whitespace-escape",
+            "head_sha": "55f291d79aa9c299ac0f02a6dfab447fc52d143b",
+            "run_id": "47433877818"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47496221990/job/145602722623",
+            "failed_gates": [],
+            "head_branch": "doc-set-log-path-8086",
+            "head_sha": "eb2c985c71f44ca219bd51d2979cb125c644565a",
+            "run_id": "47496221990"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47516650250/job/145667464003",
+            "failed_gates": [],
+            "head_branch": "claude/project-thread-5gd1bj",
+            "head_sha": "903f67d537482f4e9c8af14972518e477731d45b",
+            "run_id": "47516650250"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47521936727/job/145684073064",
+            "failed_gates": [],
+            "head_branch": "contrib/issue-15221-collect-parent-cache-b6ebdc41",
+            "head_sha": "a92980fe106b160282d6d2edb508097221df6d20",
+            "run_id": "47521936727"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47521965577/job/145684670492",
+            "failed_gates": [],
+            "head_branch": "fix/3649-pdb-syntax-error",
+            "head_sha": "866e99a3eb33542383aa3213917433ea372b9da9",
+            "run_id": "47521965577"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47524108833/job/145690241488",
+            "failed_gates": [],
+            "head_branch": "9.2.x",
+            "head_sha": "5e380e409d39bbafb66ad2dcef54ca5b4bdf9ff1",
+            "run_id": "47524108833"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47534644747/job/145722715774",
+            "failed_gates": [],
+            "head_branch": "main",
+            "head_sha": "02ecfece773b697ba448ba6be0b762428e066f4b",
+            "run_id": "47534644747"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47535240464/job/145725608709",
+            "failed_gates": [],
+            "head_branch": "fix-14920-mark-autouse-fixtures",
+            "head_sha": "ac70c811570c9b75d6118998c5ecb1964fcc9d58",
+            "run_id": "47535240464"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47543293164/job/145749540969",
+            "failed_gates": [],
+            "head_branch": "fix-warnings-recorder-pop-order",
+            "head_sha": "678a7b7e891ca42f2fcdcac4ab78eb06384f7cb9",
+            "run_id": "47543293164"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47546826144/job/145760857610",
+            "failed_gates": [],
+            "head_branch": "fix-warnings-recorder-pop-order",
+            "head_sha": "f41ed548dab1d9eff123472968e2d3ee6a63fc61",
+            "run_id": "47546826144"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47547833273/job/145763813050",
+            "failed_gates": [],
+            "head_branch": "flaky-hunter/fix-11603-docstring-multiprocess-safe",
+            "head_sha": "40301e4d8763241932783228b0006f1279c516aa",
+            "run_id": "47547833273"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47552991203/job/145780446315",
+            "failed_gates": [],
+            "head_branch": "flaky-hunter/fix-11603-docstring-multiprocess-safe",
+            "head_sha": "f210373e70550d2cbdbddbe800fb563007805aaa",
+            "run_id": "47552991203"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47559310612/job/145799838641",
+            "failed_gates": [],
+            "head_branch": "fix/10553-capture-resume-replaced-stdout",
+            "head_sha": "0b0ebc82750481989f9d705f3056ee92ca48351a",
+            "run_id": "47559310612"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47574921387/job/145849287333",
+            "failed_gates": [],
+            "head_branch": "main",
+            "head_sha": "bdb13e95c6bb9e13ab41ba9f43f0a104a6e18c49",
+            "run_id": "47574921387"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47587768017/job/145988871482",
+            "failed_gates": [
+              "build (ubuntu-py310-pluggy)"
+            ],
+            "head_branch": "update-plugin-list/patch-bdb13e95c",
+            "head_sha": "93751421089a1b1da9ac57b1747c95cd9e79f264",
+            "run_id": "47587768017"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47614847477/job/145974845392",
+            "failed_gates": [],
+            "head_branch": "flaky-hunter/fix-11603-docstring-multiprocess-safe",
+            "head_sha": "a782f363c2452e2aec22a137f3426228770ab098",
+            "run_id": "47614847477"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47617911813/job/145985156943",
+            "failed_gates": [],
+            "head_branch": "update-plugin-list/patch-bdb13e95c",
+            "head_sha": "93751421089a1b1da9ac57b1747c95cd9e79f264",
+            "run_id": "47617911813"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47619067458/job/145990926236",
+            "failed_gates": [],
+            "head_branch": "main",
+            "head_sha": "26a3e489cd504a7302540d0fd929fa91c54b0b20",
+            "run_id": "47619067458"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47619088581/job/145991486146",
+            "failed_gates": [],
+            "head_branch": "patchback/backports/9.2.x/26a3e489cd504a7302540d0fd929fa91c54b0b20/pr-15544",
+            "head_sha": "ad9f5b6ff7a5e96ae2c5ce27dcc00a29a9301633",
+            "run_id": "47619088581"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47620174232/job/145993859533",
+            "failed_gates": [],
+            "head_branch": "fix-9007-runpy-get-code",
+            "head_sha": "da99e42f18970aa28b076c1c918910afed786154",
+            "run_id": "47620174232"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47620909496/job/145995055490",
+            "failed_gates": [],
+            "head_branch": "9.2.x",
+            "head_sha": "58633baf9f7767cea3c1446a4e5b13a531cb555a",
+            "run_id": "47620909496"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47624707371/job/146006300806",
+            "failed_gates": [],
+            "head_branch": "flaky-hunter/fix-11603-docstring-multiprocess-safe",
+            "head_sha": "782ad4b13ed662224f36dddc4c6b85067141fd8b",
+            "run_id": "47624707371"
+          },
+          {
+            "defect": true,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47671051809/job/146153502968",
+            "failed_gates": [
+              "build (macos-py310)",
+              "build (macos-py312)",
+              "build (macos-py313)",
+              "build (macos-py314)",
+              "build (macos-py315)",
+              "build (ubuntu-py310-lsof-numpy-pexpect)",
+              "build (ubuntu-py310-xdist)",
+              "build (ubuntu-py311)",
+              "build (ubuntu-py312)",
+              "build (ubuntu-py313-pexpect)",
+              "build (ubuntu-py314)",
+              "build (ubuntu-py315)",
+              "build (ubuntu-pypy3-xdist)",
+              "build (windows-py310-xdist)",
+              "build (windows-py311)",
+              "build (windows-py312)",
+              "build (windows-py313)",
+              "build (windows-py314)",
+              "build (windows-py315)"
+            ],
+            "head_branch": "fix/cache-parent-dir-collection",
+            "head_sha": "312c9149c8ca8e413d26887e01af9a8a1c5ab57f",
+            "run_id": "47671051809"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47672175779/job/146158413521",
+            "failed_gates": [],
+            "head_branch": "fix/cache-parent-dir-collection",
+            "head_sha": "fcfdfe00dc43403b95bcdfb044c5e5ee033e8e8c",
+            "run_id": "47672175779"
+          },
+          {
+            "defect": false,
+            "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47689354800/job/146212560925",
+            "failed_gates": [],
+            "head_branch": "fix-10651-syspathinsert-subprocess",
+            "head_sha": "b6202427cc6d3c3b72c9ab9ec2bce667414bc059",
+            "run_id": "47689354800"
+          }
+        ],
+        "primary_gate_missed_defects": 1,
+        "primary_gate_passed_clean_runs": 76,
+        "provenance": {
+          "excluded_cancelled_runs": 16,
+          "observed_job_timestamp_span_utc": [
+            "2026-11-30T07:02:13Z",
+            "2026-12-06T19:20:07Z"
+          ],
+          "retrieved_at_utc": "2026-12-06T20:19:40Z",
+          "source_repository": "https://github.com/pytest-dev/pytest",
+          "source_runs_endpoint": "https://api.github.com/repos/pytest-dev/pytest/actions/workflows/22158026/runs?per_page=100&status=completed&page=1"
+        },
+        "regime_3_missed_escapes": {
+          "certifies_zero_unknowns": false,
+          "examples": [
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46527359845/job/142241458182",
+              "flagged_by": [
+                "build (ubuntu-pypy3-xdist)"
+              ],
+              "head_branch": "fix-13198-where-explanation",
+              "head_sha": "ded72db3f95e0843734936bf30689b2aef2aa9bc",
+              "n_gates_flagged": 1,
+              "n_gates_passed_despite_defect": 30,
+              "run_id": "46527359845",
+              "slipped_past_primary_gate": true
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46914930360/job/143589067138",
+              "flagged_by": [
+                "build (ubuntu-py310-xdist)"
+              ],
+              "head_branch": "fix/pdb-exception-group-leaf",
+              "head_sha": "e3a606e2e0f15f25ecc3c735b4cc60a7ff64a82a",
+              "n_gates_flagged": 1,
+              "n_gates_passed_despite_defect": 30,
+              "run_id": "46914930360",
+              "slipped_past_primary_gate": false
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47416107869/job/145339989230",
+              "flagged_by": [
+                "build (ubuntu-py310-pluggy)",
+                "build (ubuntu-py310-xdist)"
+              ],
+              "head_branch": "contrib/pytest-15531-terminal-width",
+              "head_sha": "65050d4e222454c2e174fa922d553e5e4cf71aae",
+              "n_gates_flagged": 2,
+              "n_gates_passed_despite_defect": 29,
+              "run_id": "47416107869",
+              "slipped_past_primary_gate": false
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46572816407/job/142392559212",
+              "flagged_by": [
+                "build (macos-py310)",
+                "build (macos-py312)",
+                "build (ubuntu-py310-lsof-numpy-pexpect)",
+                "build (ubuntu-py310-pluggy)",
+                "build (ubuntu-py310-xdist)",
+                "build (ubuntu-py311)",
+                "build (ubuntu-py312)",
+                "build (ubuntu-pypy3-xdist)"
+              ],
+              "head_branch": "fix-pytester-popen-env",
+              "head_sha": "8ade2c7315d0803e7b81fc4e81bfcc46cfa5e8e2",
+              "n_gates_flagged": 8,
+              "n_gates_passed_despite_defect": 23,
+              "run_id": "46572816407",
+              "slipped_past_primary_gate": false
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46574865491/job/142398696651",
+              "flagged_by": [
+                "build (macos-py310)",
+                "build (macos-py312)",
+                "build (ubuntu-py310-lsof-numpy-pexpect)",
+                "build (ubuntu-py310-pluggy)",
+                "build (ubuntu-py310-xdist)",
+                "build (ubuntu-py311)",
+                "build (ubuntu-py312)",
+                "build (ubuntu-pypy3-xdist)"
+              ],
+              "head_branch": "fix-pytester-popen-env",
+              "head_sha": "0a09a25ca13921a9986ffb35f4b538854f61ab8e",
+              "n_gates_flagged": 8,
+              "n_gates_passed_despite_defect": 23,
+              "run_id": "46574865491",
+              "slipped_past_primary_gate": false
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47671051809/job/146153502968",
+              "flagged_by": [
+                "build (macos-py310)",
+                "build (macos-py312)",
+                "build (macos-py313)",
+                "build (macos-py314)",
+                "build (macos-py315)",
+                "build (ubuntu-py310-lsof-numpy-pexpect)",
+                "build (ubuntu-py310-xdist)",
+                "build (ubuntu-py311)",
+                "build (ubuntu-py312)",
+                "build (ubuntu-py313-pexpect)",
+                "build (ubuntu-py314)",
+                "build (ubuntu-py315)",
+                "build (ubuntu-pypy3-xdist)",
+                "build (windows-py310-xdist)",
+                "build (windows-py311)",
+                "build (windows-py312)",
+                "build (windows-py313)",
+                "build (windows-py314)",
+                "build (windows-py315)"
+              ],
+              "head_branch": "fix/cache-parent-dir-collection",
+              "head_sha": "312c9149c8ca8e413d26887e01af9a8a1c5ab57f",
+              "n_gates_flagged": 19,
+              "n_gates_passed_despite_defect": 12,
+              "run_id": "47671051809",
+              "slipped_past_primary_gate": false
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/47281420367/job/144872822980",
+              "flagged_by": [
+                "build (macos-py310)",
+                "build (macos-py312)",
+                "build (macos-py313)",
+                "build (macos-py314)",
+                "build (macos-py315)",
+                "build (ubuntu-py310-lsof-numpy-pexpect)",
+                "build (ubuntu-py310-pluggy)",
+                "build (ubuntu-py310-xdist)",
+                "build (ubuntu-py311)",
+                "build (ubuntu-py312)",
+                "build (ubuntu-py313-pexpect)",
+                "build (ubuntu-py314)",
+                "build (ubuntu-py315)",
+                "build (ubuntu-pypy3-xdist)",
+                "build (windows-py310-pluggy)",
+                "build (windows-py310-xdist)",
+                "build (windows-py311)",
+                "build (windows-py312)",
+                "build (windows-py313)",
+                "build (windows-py314)",
+                "build (windows-py315)"
+              ],
+              "head_branch": "fix/assertion-summary-terminal-width",
+              "head_sha": "da114f33e801a4dd49ebe15896354b2b4a0c636e",
+              "n_gates_flagged": 21,
+              "n_gates_passed_despite_defect": 10,
+              "run_id": "47281420367",
+              "slipped_past_primary_gate": false
+            },
+            {
+              "evidence_url": "https://github.com/pytest-dev/pytest/actions/runs/46895505617/job/143518212766",
+              "flagged_by": [
+                "build (macos-py310)",
+                "build (macos-py312)",
+                "build (macos-py313)",
+                "build (macos-py314)",
+                "build (macos-py315)",
+                "build (plugins)",
+                "build (ubuntu-py310-lsof-numpy-pexpect)",
+                "build (ubuntu-py310-pluggy)",
+                "build (ubuntu-py310-xdist)",
+                "build (ubuntu-py311)",
+                "build (ubuntu-py312)",
+                "build (ubuntu-py313-pexpect)",
+                "build (ubuntu-py314)",
+                "build (ubuntu-py315)",
+                "build (ubuntu-pypy3-xdist)",
+                "build (windows-py310-pluggy)",
+                "build (windows-py310-xdist)",
+                "build (windows-py311)",
+                "build (windows-py312)",
+                "build (windows-py313)",
+                "build (windows-py314)",
+                "build (windows-py315)"
+              ],
+              "head_branch": "fix/8031-runtime-final",
+              "head_sha": "e20da1f2506f29227e85c944a98e274a77f5bc16",
+              "n_gates_flagged": 22,
+              "n_gates_passed_despite_defect": 9,
+              "run_id": "46895505617",
+              "slipped_past_primary_gate": false
+            }
+          ],
+          "n_defective_runs_missed_by_primary": 1,
+          "n_gates_missing_all_defects": 9,
+          "note": "Passing 'check' only proves no matrix job in workflow 22158026 failed; it never certifies zero post-merge bugs. Even within the observed CI matrix, run 46527359845 slipped past build (ubuntu-py310-xdist) and 29 other CPython jobs (caught only by build (ubuntu-pypy3-xdist)), while run 46914930360 slipped past 30 of 31 matrix jobs."
+        },
+        "source_files": [
+          {
+            "bytes": 8032474,
+            "path": "data/dataset_a_pytest_ci/pytest_workflow_22158026_jobs_raw.json",
+            "sha256": "18ddbd9ac79857a52285343ea1ab65426ec80002afc392b10ee3ed4517833dd6"
+          },
+          {
+            "bytes": 1924,
+            "path": "data/dataset_a_pytest_ci/PROVENANCE.json",
+            "sha256": "aaa579a289fd14041d6a9983d65ba387d5dad0e318fecc8052333f2c41dcb7d0"
+          }
+        ]
+      },
+      "title": "Dataset A: pytest-dev/pytest GitHub Actions CI Matrix (84 Contiguous Completed Runs)"
+    },
+    "dataset_b_audit_ledger": {
+      "certifies_zero_unknowns": false,
+      "dataset_id": "dataset_b_audit_ledger",
+      "default_assumptions": {
+        "alert_fatigue_alpha": 0.0,
+        "assumed_gate_costs_minutes": {
+          "builder_shipped_verifier": 1.0,
+          "builder_unit_tests": 0.5,
+          "disjoint_blocker_audit": 15.0,
+          "strict_zero_caveat_stop_gate": 5.0
+        },
+        "cost_unit": "minutes",
+        "escaped_defect_cost_L_esc": 240.0,
+        "false_alarm_cost_C_fp": 15.0,
+        "gate_cost_source": "user_assumption_unmeasured_in_raw_ledger",
+        "primary_gate": "disjoint_blocker_audit"
+      },
+      "evaluated_at_defaults": {
+        "gates": [
+          {
+            "blocker_escape_rate": 0.982609,
+            "gate": "builder_unit_tests",
+            "marginal_after_prior_stage": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                }
+              ],
+              "breakeven_L_esc": 139.542683,
+              "delta_cost": -0.359952,
+              "expected_avoided_loss": 0.859952,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.017391
+            },
+            "regime": "regime_1_clear_win",
+            "regime_reason": "net_cost_reduction",
+            "role": "stage_1_baseline",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.359952,
+                  "tpr_eff": 0.017391
+                }
+              ],
+              "breakeven_L_esc": 139.542683,
+              "delta_cost": -0.359952,
+              "expected_avoided_loss": 0.859952,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.017391
+            }
+          },
+          {
+            "blocker_escape_rate": 0.965217,
+            "gate": "builder_shipped_verifier",
+            "marginal_after_prior_stage": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 279.085366,
+                  "delta_cost": 0.140048,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 279.085366,
+                  "delta_cost": 0.140048,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 279.085366,
+                  "delta_cost": 0.140048,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 279.085366,
+                  "delta_cost": 0.140048,
+                  "tpr_eff": 0.017391
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 279.085366,
+                  "delta_cost": 0.140048,
+                  "tpr_eff": 0.017391
+                }
+              ],
+              "breakeven_L_esc": 279.085366,
+              "delta_cost": 0.140048,
+              "expected_avoided_loss": 0.859952,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.017391
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "below_breakeven_threshold",
+            "role": "stage_2_after_unit_tests",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.719904,
+                  "tpr_eff": 0.034783
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.719904,
+                  "tpr_eff": 0.034783
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.719904,
+                  "tpr_eff": 0.034783
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.719904,
+                  "tpr_eff": 0.034783
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 139.542683,
+                  "delta_cost": -0.719904,
+                  "tpr_eff": 0.034783
+                }
+              ],
+              "breakeven_L_esc": 139.542683,
+              "delta_cost": -0.719904,
+              "expected_avoided_loss": 1.719904,
+              "false_alarm_cost_term": 0.0,
+              "tpr_eff": 0.034783
+            }
+          },
+          {
+            "blocker_escape_rate": 0.034783,
+            "gate": "disjoint_blocker_audit",
+            "marginal_after_prior_stage": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 76.497905,
+                  "delta_cost": -32.514662,
+                  "tpr_eff": 0.965217
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 79.043389,
+                  "delta_cost": -30.977668,
+                  "tpr_eff": 0.934134
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 81.588874,
+                  "delta_cost": -29.53658,
+                  "tpr_eff": 0.90499
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 86.679843,
+                  "delta_cost": -26.908321,
+                  "tpr_eff": 0.851837
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 96.861781,
+                  "delta_cost": -22.480637,
+                  "tpr_eff": 0.762294
+                }
+              ],
+              "breakeven_L_esc": 76.497905,
+              "delta_cost": -32.514662,
+              "expected_avoided_loss": 47.727332,
+              "false_alarm_cost_term": 0.21267,
+              "tpr_eff": 0.965217
+            },
+            "regime": "regime_1_clear_win",
+            "regime_reason": "net_cost_reduction",
+            "role": "stage_3_after_builder_gates",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 76.497905,
+                  "delta_cost": -32.514662,
+                  "tpr_eff": 0.965217
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 79.043389,
+                  "delta_cost": -30.977668,
+                  "tpr_eff": 0.934134
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 81.588874,
+                  "delta_cost": -29.53658,
+                  "tpr_eff": 0.90499
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 86.679843,
+                  "delta_cost": -26.908321,
+                  "tpr_eff": 0.851837
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 96.861781,
+                  "delta_cost": -22.480637,
+                  "tpr_eff": 0.762294
+                }
+              ],
+              "breakeven_L_esc": 76.497905,
+              "delta_cost": -32.514662,
+              "expected_avoided_loss": 47.727332,
+              "false_alarm_cost_term": 0.21267,
+              "tpr_eff": 0.965217
+            }
+          },
+          {
+            "blocker_escape_rate": 0.034783,
+            "gate": "strict_zero_caveat_stop_gate",
+            "marginal_after_prior_stage": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.891421,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.891421,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.891421,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.891421,
+                  "tpr_eff": 0.0
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": null,
+                  "delta_cost": 9.891421,
+                  "tpr_eff": 0.0
+                }
+              ],
+              "breakeven_L_esc": null,
+              "delta_cost": 9.891421,
+              "expected_avoided_loss": 0.0,
+              "false_alarm_cost_term": 4.891421,
+              "tpr_eff": 0.0
+            },
+            "regime": "regime_2_net_drag",
+            "regime_reason": "redundant_and_noisy_fpr",
+            "role": "stage_4_after_disjoint_blocker_audit",
+            "standalone": {
+              "alert_fatigue_sweep": [
+                {
+                  "alpha": 0.0,
+                  "breakeven_L_esc": 49.739657,
+                  "delta_cost": -37.835911,
+                  "tpr_eff": 0.965217
+                },
+                {
+                  "alpha": 0.5,
+                  "breakeven_L_esc": 65.188342,
+                  "delta_cost": -26.52523,
+                  "tpr_eff": 0.736475
+                },
+                {
+                  "alpha": 1.0,
+                  "breakeven_L_esc": 80.637027,
+                  "delta_cost": -19.548418,
+                  "tpr_eff": 0.595379
+                },
+                {
+                  "alpha": 2.0,
+                  "breakeven_L_esc": 111.534397,
+                  "delta_cost": -11.392964,
+                  "tpr_eff": 0.430446
+                },
+                {
+                  "alpha": 4.0,
+                  "breakeven_L_esc": 173.329137,
+                  "delta_cost": -3.804724,
+                  "tpr_eff": 0.276985
+                }
+              ],
+              "breakeven_L_esc": 49.739657,
+              "delta_cost": -37.835911,
+              "expected_avoided_loss": 47.727332,
+              "false_alarm_cost_term": 4.891421,
+              "tpr_eff": 0.965217
+            }
+          }
+        ],
+        "regime_1_clear_win_gates": [
+          "builder_unit_tests",
+          "disjoint_blocker_audit"
+        ],
+        "regime_2_net_drag_gates": [
+          "builder_shipped_verifier",
+          "strict_zero_caveat_stop_gate"
+        ],
+        "regime_counts": {
+          "regime_1_clear_win": 2,
+          "regime_2_net_drag": 2,
+          "regime_3_missed_escapes_examples": 8
+        }
+      },
+      "measured_facts": {
+        "all_severities_survival": {
+          "caught_by_shipped_verifier_only": 2,
+          "caught_by_unit_tests": 2,
+          "survival_rate_both_builder_gates": 0.982301,
+          "survival_rate_unit_tests": 0.99115,
+          "survived_both_builder_gates": 222
+        },
+        "base_defect_rate_p": 0.20603,
+        "blocker_survival": {
+          "caught_by_shipped_verifier_only": 2,
+          "caught_by_unit_tests": 2,
+          "survival_rate_both_builder_gates": 0.965217,
+          "survival_rate_unit_tests": 0.982609,
+          "survived_both_builder_gates": 111
+        },
+        "category_shape_counts": {
+          "CS01": 50,
+          "CS02": 14,
+          "CS03": 11,
+          "CS04": 52,
+          "CS05": 10,
+          "CS06": 13,
+          "CS07": 10,
+          "CS08": 1,
+          "CS09": 3,
+          "CS10": 19,
+          "CS11": 16,
+          "CS11_NOVEL_UNSEEN": 3,
+          "CS13": 16,
+          "CS14": 6,
+          "CS15": 2
+        },
+        "failure_shapes_blockers": 115,
+        "failure_shapes_errata_rows": 4,
+        "failure_shapes_non_blockers": 111,
+        "failure_shapes_total_rows": 226,
+        "failure_shapes_unconfirmed_static": 1,
+        "false_alarm_and_errata_examples": {
+          "errata_correction_rows": [
+            {
+              "event_id": "FS-0023",
+              "mechanism": "ERRATA to FS-0005: FS-0005 misstated 'missed 952/1,800 random faults'. Actual craig-work finding: 952 of 1,800 random faults on other shapes PASSED the bundle's own heal test (53%), 848 failed, and 735 returned the origi",
+              "severity": "BLOCKER"
+            },
+            {
+              "event_id": "FS-0024",
+              "mechanism": "ERRATA to FS-0002: 18.7% was NOT a figure from the builder's report; it is the classifier's share of views on the same 60 most-viewed questions computed by craig-work (classifier 18.7% vs single-rater craig-work reading ",
+              "severity": "BLOCKER"
+            },
+            {
+              "event_id": "FS-0069",
+              "mechanism": "ERRATA to FS-0066: Remove loaded terms 'prior laundering' / 'fake 0.0293' (no concealment or intent found; changed priors were written openly in the v2 seal before the v2 run and 0.0293 is computed accurately from them).",
+              "severity": "CAVEAT"
+            },
+            {
+              "event_id": "FS-0070",
+              "mechanism": "ERRATA to FS-0065: Of the 13 valid objects altered at default flags, 1 (single inward room) was disclosed in the builder's report, so 12 are undisclosed.",
+              "severity": "BLOCKER"
+            }
+          ],
+          "invalid_review_rows": [
+            {
+              "date": "2026-11-03",
+              "run": "Q4 initial independent review of sparse rehearsal mechanics",
+              "status": "Invalid review; reviewer archive-selection defect",
+              "what": "The first CPU review rejected calibration residual_last after comparing one recorded job to the full 22-job reference archive. The original invalid review is retained."
+            }
+          ],
+          "strict_caveat_fpr_on_passing_runs": 0.410714,
+          "strict_caveat_stop_count": 115
+        },
+        "gates": [
+          {
+            "assumed_cost_minutes": 0.5,
+            "conditional_tpr_given_prior_pass": 0.017391,
+            "cost_source": "user_assumption_unmeasured_in_raw_ledger",
+            "fdr": 0.0,
+            "fn": 113,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "builder_unit_tests",
+            "incremental_delta_fpr": 0.0,
+            "incremental_delta_tpr": 0.017391,
+            "marginal_fdr": 0.0,
+            "marginal_new_fp": 0,
+            "marginal_new_tp": 2,
+            "stage_description": "Builder-authored unit test suite (measured via survived_unit_tests=false on 115 logged blockers).",
+            "tn": 280,
+            "tp": 2,
+            "tpr": 0.017391
+          },
+          {
+            "assumed_cost_minutes": 1.0,
+            "conditional_tpr_given_prior_pass": 0.017699,
+            "cost_source": "user_assumption_unmeasured_in_raw_ledger",
+            "fdr": 0.0,
+            "fn": 111,
+            "fp": 0,
+            "fpr": 0.0,
+            "gate": "builder_shipped_verifier",
+            "incremental_delta_fpr": 0.0,
+            "incremental_delta_tpr": 0.017391,
+            "marginal_fdr": 0.0,
+            "marginal_new_fp": 0,
+            "marginal_new_tp": 2,
+            "stage_description": "Builder-shipped verifier added after unit tests (measured via survived_shipped_verifier=false).",
+            "tn": 280,
+            "tp": 4,
+            "tpr": 0.034783
+          },
+          {
+            "assumed_cost_minutes": 15.0,
+            "conditional_tpr_given_prior_pass": 1.0,
+            "cost_source": "user_assumption_unmeasured_in_raw_ledger",
+            "fdr": 0.06655,
+            "fn": 4,
+            "fp": 5,
+            "fp_components": {
+              "failure_shapes_errata_corrections": 4,
+              "ledger_invalid_reviews": 1
+            },
+            "fpr": 0.017857,
+            "gate": "disjoint_blocker_audit",
+            "incremental_delta_fpr": 0.017857,
+            "incremental_delta_tpr": 0.965217,
+            "marginal_fdr": 0.06655,
+            "marginal_new_fp": 5,
+            "marginal_new_tp": 111,
+            "stage_description": "Disjoint independent blocker audit after unit tests + shipped verifier (FP counts invalid review + 4 errata rows).",
+            "tn": 275,
+            "tp": 111,
+            "tpr": 0.965217
+          },
+          {
+            "assumed_cost_minutes": 5.0,
+            "conditional_tpr_given_prior_pass": 0.0,
+            "cost_source": "user_assumption_unmeasured_in_raw_ledger",
+            "fdr": 0.621182,
+            "fn": 4,
+            "fp": 115,
+            "fpr": 0.410714,
+            "gate": "strict_zero_caveat_stop_gate",
+            "incremental_delta_fpr": 0.410714,
+            "incremental_delta_tpr": 0.0,
+            "marginal_fdr": 1.0,
+            "marginal_new_fp": 115,
+            "marginal_new_tp": 0,
+            "stage_description": "Strict policy blocking merges on any non-blocking caveat (FP = 115 PASS WITH CAVEATS out of 280 passing ledger runs; 0 marginal blocker lift after disjoint_blocker_audit).",
+            "tn": 165,
+            "tp": 111,
+            "tpr": 0.965217
+          }
+        ],
+        "ledger_status_buckets": {
+          "fail_or_stop": 82,
+          "partial": 21,
+          "pass_clean": 165,
+          "pass_with_caveats": 115,
+          "prelaunch_or_diagnostic": 15
+        },
+        "ledger_total_rows": 398,
+        "passing_runs_denominator": 280,
+        "provenance": {
+          "cost_measurement_disclosure": "Neither raw ledger file records per-gate wall-clock execution durations; all survival/catch/false-alarm counts and rates are measured directly from the raw files while gate execution costs C_g for Dataset B are explicit user-assumption parameters.",
+          "upstream_github_commit_sha": "a2829198d7e3f356f29a56a1fef43809e6d37761",
+          "upstream_github_repository": "https://github.com/Atlas3DSS/chemistry-coprocessor",
+          "upstream_hf_dataset": "https://huggingface.co/datasets/Atlas3D/verified-ledger-ratchet2-raw-traces",
+          "upstream_hf_revision_sha": "042bda11bf6bbc284cb830596d495dcd0ad25bcf"
+        },
+        "regime_3_missed_escapes": {
+          "blocker_escape_examples": [
+            {
+              "category_shape": "CS05",
+              "caught_by": "craig-work",
+              "event_id": "FS-0001",
+              "mechanism": "F1: Tag regex eats shared '|' in '|a|b|c|', silently dropping 96,165 of 259,908 tags across 78,782 questions.",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS02",
+              "caught_by": "craig-work",
+              "event_id": "FS-0002",
+              "mechanism": "F2: Gold-60 was builder-written; independent 220-question hand-audit showed 21/35 delete precision, 19/35 auto-fix, and 40.6% (53.7% borderline) non-creative top-60 views vs reported 18.7%, invalidating '72% genuine 3D e",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS02",
+              "caught_by": "craig-work",
+              "event_id": "FS-0003",
+              "mechanism": "F3: Canon catalog was builder-written in-sample with no external sources, locked 14 min after thresholds; 91/202 was exact minimum passing count and dropped to 89/202 (44.06%, below bar) when builder commentary field rem",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS03",
+              "caught_by": "craig-work",
+              "event_id": "FS-0004",
+              "mechanism": "F4: S_45 100% coverage guaranteed by catch-all fallback rule; 5-tool list scores identically, so no 8-12 floor is demonstrated.",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS04",
+              "caught_by": "craig-work",
+              "event_id": "FS-0005",
+              "mechanism": "F5: Outside builder's 60-mesh suite, fuses capped 12/12 open art meshes default-off, flipped hollow box cavity (vol 7->9), halved Mirror width (2.0->1.0) with error=0, moved 3/3 placed origins, reordered 10/12 valid modi",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS01",
+              "caught_by": "craig-work",
+              "event_id": "FS-0006",
+              "mechanism": "F6: Shipped verifier caught 0 of 9 planted lies (headline altered to 31.47%, limitations deleted, failed metrics left SURVIVED, 20,000 parquet rows relabelled, calibration views x10, Brier altered).",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS03",
+              "caught_by": "craig-work",
+              "event_id": "FS-0007",
+              "mechanism": "F7a: O12 meta-gate marked SURVIVED by hardcoded constants for spin and audit before any audit occurred.",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            },
+            {
+              "category_shape": "CS10",
+              "caught_by": "craig-work",
+              "event_id": "FS-0008",
+              "mechanism": "F7b/F9: Report rewrote O01 sealed action verbatim text, titled section 3 'The Cure', and failed project linter on host name (line 26).",
+              "severity": "BLOCKER",
+              "survived_shipped_verifier": true,
+              "survived_unit_tests": true
+            }
+          ],
+          "certifies_zero_unknowns": false,
+          "checker_false_acceptance_examples": [
+            {
+              "date": "2026-11-03",
+              "run": "Sparse rehearsal prototype evidence checker (prelaunch CPU)",
+              "status": "Prototype checker defect; corrected before GPU submission",
+              "what": "The 46137b4 checker accepted paired-identical finite evidence with invalid virtual-prefix, position, count or summary-shape metadata. CPU provenance fixtures omitted required native metadata/count fields. No sparse rehea"
+            },
+            {
+              "date": "2026-11-04",
+              "run": "Sparse AOT CPU provenance observer",
+              "status": "CPU false-acceptance findings; limited correction accepted",
+              "what": "The CPU observer could report success for zero-live-work projection calls, and a caught finish-validation error could later be reported as successful. These were synthetic CPU findings, not observed native GPU failures. "
+            },
+            {
+              "date": "2026-11-04",
+              "run": "Sparse AOT CPU request capture delegate integrity",
+              "status": "CPU false acceptance; corrected at CPU level",
+              "what": "A mutable capture wrapper allowed substitution of a different graph delegate and could falsely report the intended reference capture. The [original review](../chemistry_sparse_aot_capture_review.json) and [CPU reproducti"
+            }
+          ],
+          "note": "224/226 (99.12%) logged failure shapes survived builder unit tests and 222/226 (98.23%) survived both unit tests and builder-shipped verifiers (111/115 = 96.52% of blockers). Even disjoint audits do not certify zero unknowns: the unedited ledger records multi-round R1->R2/R3 misses, 1 invalid-review archive defect, 3 prelaunch checker false-acceptance bugs, 4 errata corrections, and 1 unconfirmed static finding.",
+          "r1_to_r2_multiround_examples": [
+            {
+              "date": "2026-12-02",
+              "run": "#1104B / #2173 / #1106 CounterfactualSNARK-Gated Bridge (H_B5 Falsified by C2 + [A1] Budget Disclosure)",
+              "status": "H_B1-H_B4 PASS / H_B5 FALSIFIED (Audited att-4f49695c)",
+              "what": "Independent audit CLEAN PASS (att-4f49695c, 52/52) verified 0.0 noninterference/fallback/rollback, 0.00000 Track W KLD, 0 regressions, and 100% tamper/replay/SNARK-Kill soundness, while falsifying H_B5 because native 481"
+            },
+            {
+              "date": "2026-12-03",
+              "run": "#1160 Foveated QSA Look-Alike Indexer Hardening + Verified-Ledger Widen-on-Fail on Frozen Qwen3.5-4B (Audited att-5a448fd5)",
+              "status": "Audited CLEAN PASS (+83.33 pp Q2 vs Q1 p=1.78e-15 at 5.76% Decode KV; Q2+VL 96.67% vs 91.67% Dense; 0/40 Unverifiable Widen Fires)",
+              "what": "Independently audited CLEAN PASS by voltron-hub (att-5a448fd5, 122/122, 0 blockers, [A1]-[A5], 13/13 SHA-256 OK, pre-reg & 6/6 code lock strictly predate r2 eval with honest aborted-r1 dead-ReLU logit_scale=1.0 disclosur"
+            },
+            {
+              "date": "2026-12-03",
+              "run": "#1202 Ultra-Realist US-China Commercial Co-Equilibrium & Post-1989 Failure Analysis (Lean 4.36.0 + World Bank/FRED + 200K Stress Test + Unsupervised Failure Clustering; Audited att-69c94713)",
+              "status": "Audited CLEAN PASS (Pass-2 Delta) \u2014 STRUCTURAL SENSITIVITY MODEL (NOT CALENDAR FORECAST): R1 Post-1989 100% Fail, R2 Autarky 42.64% Fail (-12.02), R3 Verified Co-Equilibrium 19.86% Irreducible Fail (+13.64), R4 Complacent Drift 100% Fail (Cliff lambda=0.06); k=4 Failure Clusters (p=0.0099) + TW1 Open Tail",
+              "what": "Independently audited CLEAN PASS on Pass-2 report-only errata delta by glm-integration (att-69c94713; Pass-1 baseline att-4a1d3277; remote MonkeyPC job-1203194420-bfe99d 6/6 tests OK, strict coverage 97.9% coequilibrium_"
+            },
+            {
+              "date": "2026-12-03",
+              "run": "#1206 Inverse Infohazard / Cost of Failing to Share Failures (4-Regime Falsifiable Lens, 20 Lean 4.36.0 Theorems, 4 Audited Empirical Anchors & Phase-Boundary Atlas; Audited att-2ee3116f)",
+              "status": "Audited CLEAN PASS ([A1]-[A5] non-blocking) \u2014 Signed Axis Delta_V_share Unifies Infohazard (<0) & Failure-Omission Hazard (>0): H1 Silence Cascade (+831.43/+822.01); H2 Naive Sharing FALSIFIED (65.0% Poisoned Well > eps*=0.05; R0=24/R1=26/R2=40 Atlas); H3 Verified Ledger Wins 53/72 (N*=3.13) & Explicitly Loses 19/72; H4 7.03x Good-Turing Shrink; H5 Infohazard Sign-Flip (-989.14 -> +188.24 Coord / -833.00 Unpatchable); 20/20 Lean 4.36.0; 99.36% Strict Coverage",
+              "what": "Independently audited CLEAN PASS by qwen-integration (att-2ee3116f, 170/170; builder max-hybrid att-37364604; 3/3 builder Quincy exit-0 jobs 20338e/a9498c/2a977d; 3/3 remote audit exit-0 jobs: a57bad Quincy Lean 4.36.0 2"
+            },
+            {
+              "date": "2026-12-03",
+              "run": "#1210 Stage-2 Track 2C: Qwen4-35B-A3B 12 GB RTX 3060 Consumer Spill Profile, 10M-Token KV Spill & External Human-Tester Kit (MonkeyPC RTX 4090 Capped 11.2 GiB; Audited att-3ebe5023)",
+              "status": "Audited PASS WITH CAVEATS ([A1]-[A5]) \u2014 ALL 5 GATES R1-R5 SUPPORTED (SIMULATED_12GB_CAP_ON_RTX4090 vs RTX 3060 Analytical Proj): Mirai 13.3 GiB Live OOM Caught vs K=96 Dynamic LRU INT4 9.29 GiB Reserved (+0.38 GiB Workspace = 9.66 GiB < 11.20 GiB, 0 OOMs); sm_86 PTX JIT Bitwise Match to sm_89 (0 Hopper/Blackwell Ops); 10M BF16 Linear-Index PCIe Wall Exposed (1,285.6 ms/tok -> 0.74 tok/s); Audit Caught Scatter-Gather BW Correction [A3] (131K B=2048 31.71->25.64 tok/s RTX 3060 Proj) & Public Ticket-ID Cleanup [A2]",
+              "what": "Independently audited PASS WITH CAVEATS by neon-illustration (att-3ebe5023, 172/172; builder mecha-monkey att-3a3ee1b7; 3/3 builder MonkeyPC exit-0 jobs 3f4d78/09342d/8d13ab; 2/2 independent MonkeyPC audit exit-0 jobs a8"
+            },
+            {
+              "date": "2026-12-04",
+              "run": "training_two_pole_nyz_scope_1239 (24 Stepped Pythia-160M/410M/1.4B Checkpoints on MonkeyPC 4090)",
+              "status": "PASS WITH CAVEATS ([C1]-[C4], ALL 3 PRIMARY BASE-PRETRAINING HYPOS HONESTLY FALSIFIED, audit att-40c5e1c6)",
+              "what": "Live evaluation of 24 stepped EleutherAI/pythia-{160m,410m,1.4b} checkpoints (job-1204103147-e18ddb exit 0, 15m, 2.80 GiB peak VRAM, 1,152 obs). Independent audit (ds-integration att-40c5e1c6, Quincy CPU job-1204105908-a"
+            }
+          ]
+        },
+        "source_files": [
+          {
+            "bytes": 225212,
+            "path": "data/dataset_b_audit_ledger/FAILURE_SHAPES_LOG.jsonl",
+            "sha256": "9279806f7ee310f28d09cf20dfda989dd5f9cf31b60a8c037a7eccc9eb192517"
+          },
+          {
+            "bytes": 778823,
+            "path": "data/dataset_b_audit_ledger/ledger.json",
+            "sha256": "8a57e1839621be50fd8e6a2d9ec1884ffff5061153b4f66240e896326e99a86a"
+          },
+          {
+            "bytes": 1565,
+            "path": "data/dataset_b_audit_ledger/PROVENANCE.json",
+            "sha256": "f8798ef0d571cd29cfae672fbd5655e51432eec1ebca5b73a88e9e63d124650a"
+          }
+        ]
+      },
+      "title": "Dataset B: Full Unedited Multi-Agent Audit Ledger (226 Failure Shapes + 398 Ledger Runs)"
+    }
+  },
+  "equation": {
+    "breakeven_L_esc": "L_esc*(g, alpha) = (C_g + (1 - p) * FPR_g * C_fp) / (p * TPR_eff(g, alpha))",
+    "delta_cost": "DeltaCost(g) = C_g + (1 - p) * FPR_g * C_fp - p * TPR_eff(g, alpha) * L_esc",
+    "effective_tpr": "TPR_eff(g, alpha) = TPR_g / (1 + alpha * FDR_g)",
+    "marginal_delta_cost": "DeltaCost(g2 | g1) = C_g2 + (1 - p) * DeltaFPR(g2 | g1) * C_fp - p * DeltaTPR_eff(g2 | g1, alpha) * L_esc"
+  },
+  "schema": "voi-gate-bench-replay-v1"
+}

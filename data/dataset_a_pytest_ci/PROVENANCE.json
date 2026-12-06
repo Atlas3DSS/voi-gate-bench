@@ -1,0 +1,49 @@
+{
+  "dataset_id": "dataset_a_pytest_ci",
+  "excluded_cancelled_run_ids": [
+    46369321756,
+    46370369536,
+    46373297958,
+    46373693830,
+    46415408349,
+    46457172286,
+    46491159081,
+    46492068198,
+    46530242569,
+    46578557989,
+    46583823752,
+    46895435027,
+    46904637979,
+    46928967482,
+    47414095133,
+    47433783283
+  ],
+  "excluded_cancelled_runs": 16,
+  "files": [
+    {
+      "bytes": 8032474,
+      "path": "pytest_workflow_22158026_jobs_raw.json",
+      "sha256": "18ddbd9ac79857a52285343ea1ab65426ec80002afc392b10ee3ed4517833dd6"
+    }
+  ],
+  "included_completed_non_cancelled_runs": 84,
+  "included_run_id_range": [
+    46370630662,
+    47689354800
+  ],
+  "license_upstream": "MIT (pytest-dev/pytest public GitHub Actions telemetry)",
+  "observed_job_timestamp_span_utc": [
+    "2026-11-30T07:02:13Z",
+    "2026-12-06T19:20:07Z"
+  ],
+  "pii_note": "Raw /runs/{run_id}/jobs payloads are saved unedited verbatim without head_commit.author.email fields (which live on /runs and contain contributor email addresses).",
+  "retrieved_at_utc": "2026-12-06T20:19:40Z",
+  "runs_page1_total_returned": 100,
+  "schema": "voi-gate-bench-provenance-v1",
+  "selection_rule": "Contiguous page 1 (per_page=100, status=completed) of workflow 22158026 excluding the 16 cancelled runs whose matrix jobs were aborted mid-flight; zero cherry-picking across the remaining 84 completed runs.",
+  "source_jobs_endpoint_template": "https://api.github.com/repos/pytest-dev/pytest/actions/runs/{run_id}/jobs?per_page=100",
+  "source_repository": "https://github.com/pytest-dev/pytest",
+  "source_runs_endpoint": "https://api.github.com/repos/pytest-dev/pytest/actions/workflows/22158026/runs?per_page=100&status=completed&page=1",
+  "source_workflow_file": "https://github.com/pytest-dev/pytest/blob/main/.github/workflows/test.yml",
+  "title": "pytest-dev/pytest GitHub Actions Test Matrix (workflow 22158026)"
+}

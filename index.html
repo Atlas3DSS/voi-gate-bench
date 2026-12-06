@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>voi-gate-bench — Verification-Tradeoff Replay &amp; Benchmark</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <p class="eyebrow">MIT Open-Source Verification Economics Benchmark</p>
+        <h1>voi-gate-bench</h1>
+        <p class="subtitle">
+          Show, never tell, when a verification gate lowers total expected cost, adds net drag, or misses unseen defects.
+        </p>
+      </div>
+      <div class="equation-box" aria-label="Core Verification-Tradeoff Equation">
+        <div class="eq-label">Core Tradeoff Equation</div>
+        <code class="eq-main">&Delta;Cost(g) = C<sub>g</sub> + (1 &minus; p)&middot;FPR<sub>g</sub>&middot;C<sub>fp</sub> &minus; p&middot;TPR<sub>eff</sub>(g, &alpha;)&middot;L<sub>esc</sub></code>
+        <code class="eq-sub">TPR<sub>eff</sub>(g, &alpha;) = TPR<sub>g</sub> / (1 + &alpha;&middot;FDR<sub>g</sub>) &nbsp;|&nbsp; L*<sub>esc</sub> = [C<sub>g</sub> + (1 &minus; p)&middot;FPR<sub>g</sub>&middot;C<sub>fp</sub>] / [p&middot;TPR<sub>eff</sub>]</code>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="dataset-bar" aria-label="Dataset Selection and CSV Upload">
+      <div class="tab-group" role="tablist" aria-label="Datasets">
+        <button id="tab-dataset-a" class="tab-btn active" type="button" role="tab" aria-selected="true">
+          Dataset A: pytest-dev/pytest CI (84 Runs)
+        </button>
+        <button id="tab-dataset-b" class="tab-btn" type="button" role="tab" aria-selected="false">
+          Dataset B: Full Audit Ledger (226 Shapes + 398 Runs)
+        </button>
+        <button id="tab-custom-csv" class="tab-btn" type="button" role="tab" aria-selected="false" hidden>
+          Custom CSV
+        </button>
+      </div>
+      <div class="csv-controls">
+        <label class="btn btn-primary" for="csv-file-input">Load Your Own CSV</label>
+        <input id="csv-file-input" type="file" accept=".csv,text/csv" hidden>
+        <button id="btn-download-template" class="btn btn-ghost" type="button">CSV Template</button>
+      </div>
+    </section>
+
+    <div id="status-banner" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+    <section class="split-grid" aria-label="Measured Facts versus User Assumptions">
+      <article class="panel panel-facts" aria-labelledby="heading-facts">
+        <div class="panel-header">
+          <span class="badge badge-facts">LOCKED TO RAW DATA &amp; SHA-256</span>
+          <h2 id="heading-facts">MEASURED FACTS</h2>
+        </div>
+        <p id="dataset-title" class="dataset-title">Loading replay summary...</p>
+        <div id="facts-kpis" class="kpi-grid"></div>
+        <div id="facts-provenance" class="provenance-box"></div>
+        <div class="zero-unknowns-lock">
+          <strong>certifies_zero_unknowns = false</strong>
+          <span>Passing observed gates never proves zero unseen defects.</span>
+        </div>
+      </article>
+
+      <article class="panel panel-assumptions" aria-labelledby="heading-assumptions">
+        <div class="panel-header">
+          <span class="badge badge-assumptions">INTERACTIVE SLIDERS — NOT MEASURED</span>
+          <h2 id="heading-assumptions">USER ASSUMPTIONS</h2>
+        </div>
+        <p id="assumptions-note" class="assumptions-note">
+          Adjust cost parameters below. Measured counts, rates, and SHA-256 pins on the left never change.
+        </p>
+
+        <div class="control-row">
+          <div class="control-label-row">
+            <label for="slider-l-esc">Escaped-bug cost L<sub>esc</sub> (minutes)</label>
+            <output id="val-l-esc" for="slider-l-esc">120</output>
+          </div>
+          <input id="slider-l-esc" type="range" min="0" max="1000" step="5" value="120">
+        </div>
+
+        <div class="control-row">
+          <div class="control-label-row">
+            <label for="slider-c-fp">False-alarm triage cost C<sub>fp</sub> (minutes)</label>
+            <output id="val-c-fp" for="slider-c-fp">15</output>
+          </div>
+          <input id="slider-c-fp" type="range" min="0" max="120" step="1" value="15">
+        </div>
+
+        <div class="control-row">
+          <div class="control-label-row">
+            <label for="slider-alpha">Alert-fatigue decay &alpha; (reduces TPR as FDR rises)</label>
+            <output id="val-alpha" for="slider-alpha">0.0</output>
+          </div>
+          <input id="slider-alpha" type="range" min="0" max="5" step="0.1" value="0">
+        </div>
+
+        <div id="primary-gate-row" class="control-row">
+          <div class="control-label-row">
+            <label for="select-primary-gate">Primary gate g<sub>1</sub> (for marginal lift TPR(g<sub>2</sub> | g<sub>1</sub>=pass))</label>
+          </div>
+          <select id="select-primary-gate" class="select-input"></select>
+        </div>
+
+        <div id="dataset-b-cost-controls" class="assumed-costs-box" hidden>
+          <div class="assumed-costs-title">Assumed gate costs C<sub>g</sub> (minutes — unmeasured in raw ledger)</div>
+          <div id="dataset-b-cost-list"></div>
+        </div>
+
+        <div class="assumptions-actions">
+          <button id="btn-reset-assumptions" class="btn btn-ghost" type="button">Reset Defaults</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="regimes-section" aria-label="Three Verification Regimes">
+      <div class="section-heading">
+        <h2>All Three Regimes Side-by-Side</h2>
+        <p>Every dataset demonstrates where checks pay off, where redundant or noisy checks create drag, and where defects still escape.</p>
+      </div>
+      <div class="regimes-grid">
+        <article class="regime-card regime-1">
+          <div class="regime-head">
+            <span class="pill pill-win">Regime 1 &middot; Clear Win (&Delta;Cost &lt; 0)</span>
+            <span id="count-regime-1" class="regime-count">0</span>
+          </div>
+          <p class="regime-desc">Gates whose avoided escaped-defect loss exceeds runtime and false-alarm cost.</p>
+          <ul id="list-regime-1" class="regime-list"></ul>
+        </article>
+
+        <article class="regime-card regime-2">
+          <div class="regime-head">
+            <span class="pill pill-drag">Regime 2 &middot; Net Drag (&Delta;Cost &ge; 0)</span>
+            <span id="count-regime-2" class="regime-count">0</span>
+          </div>
+          <p class="regime-desc">Redundant correlated checks (~0 marginal lift), noisy high-FPR checks, or gates below break-even L*<sub>esc</sub>.</p>
+          <ul id="list-regime-2" class="regime-list"></ul>
+        </article>
+
+        <article class="regime-card regime-3">
+          <div class="regime-head">
+            <span class="pill pill-escape">Regime 3 &middot; Missed Escapes</span>
+            <span id="count-regime-3" class="regime-count">0</span>
+          </div>
+          <p id="regime-3-note" class="regime-desc"></p>
+          <ul id="list-regime-3" class="regime-list"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="chart-section" aria-label="Marginal DeltaCost Chart">
+      <div class="section-heading">
+        <h2>Marginal &Delta;Cost(g) Breakdown (Live Under Current Assumptions)</h2>
+        <p>Negative bars (left, green) reduce expected cost per run; positive bars (right, red) add net drag.</p>
+      </div>
+      <div id="chart-container" class="chart-container"></div>
+    </section>
+
+    <section class="table-section" aria-label="Per-Gate Verification Table">
+      <div class="section-heading table-heading">
+        <div>
+          <h2>Per-Gate Measured Rates vs. Evaluated Tradeoffs</h2>
+          <p>Compare standalone TPR against marginal conditional lift TPR(g<sub>2</sub> | g<sub>1</sub>=pass) and exact break-even L*<sub>esc</sub>.</p>
+        </div>
+        <input id="gate-search" class="search-input" type="search" placeholder="Filter gates..." aria-label="Filter gates">
+      </div>
+      <div class="table-wrap">
+        <table class="voi-table">
+          <thead>
+            <tr>
+              <th class="col-fact">Gate</th>
+              <th class="col-fact">C<sub>g</sub> (min)</th>
+              <th class="col-fact">TP / FP / FN</th>
+              <th class="col-fact">Standalone TPR</th>
+              <th class="col-fact">FPR / FDR</th>
+              <th class="col-fact">Marginal TPR(g<sub>2</sub>|g<sub>1</sub>)</th>
+              <th class="col-assump">TPR<sub>eff</sub>(&alpha;)</th>
+              <th class="col-assump">Standalone &Delta;Cost</th>
+              <th class="col-assump">Marginal &Delta;Cost</th>
+              <th class="col-assump">Break-even L*<sub>esc</sub></th>
+              <th class="col-assump">Regime</th>
+            </tr>
+          </thead>
+          <tbody id="gate-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="fatigue-section" aria-label="Alert-Fatigue Sensitivity">
+      <div class="section-heading">
+        <h2>Alert-Fatigue Sensitivity (Gates with FDR &gt; 0)</h2>
+        <p>Clean gates (FDR = 0) are invariant to &alpha;. Noisy gates lose effective recall and require higher L*<sub>esc</sub> to break even.</p>
+      </div>
+      <div id="fatigue-container" class="fatigue-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>voi-gate-bench &middot; MIT License &middot; Zero dependencies, zero CDNs, zero trackers, 100% client-side CSV parsing.</span>
+      <span>Replay locally in &lt;1s: <code>/usr/bin/python3 -I scripts/replay_voi.py</code></span>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

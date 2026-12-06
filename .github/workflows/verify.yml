@@ -1,0 +1,28 @@
+name: Verify voi-gate-bench
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay from raw datasets (bare python3 -I)
+        run: python3 -I scripts/replay_voi.py --stdout-only
+      - name: Run standalone fail-closed verifier
+        run: python3 -I scripts/verify_voi_bench.py
+      - name: Run hostile --self-test-lies suite
+        run: python3 -I scripts/verify_voi_bench.py --self-test-lies
+      - name: Run zero-mock unit tests
+        run: python3 -I tests/test_voi_bench.py
+      - name: Check zero bytecode clutter
+        run: |
+          if [ -n "$(find . -name '*.pyc' -o -name '__pycache__')" ]; then
+            echo "Found bytecode clutter"
+            exit 1
+          fi
+      - name: Syntax-check browser JS
+        run: node --check app.js

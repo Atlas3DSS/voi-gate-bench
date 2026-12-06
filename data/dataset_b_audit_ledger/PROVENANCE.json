@@ -1,0 +1,28 @@
+{
+  "copied_at_utc": "2026-12-06T20:26:10Z",
+  "cost_measurement_disclosure": "Neither raw ledger file records per-gate wall-clock execution durations; all survival/catch/false-alarm counts and rates are measured directly from the raw files while gate execution costs C_g for Dataset B are explicit user-assumption parameters.",
+  "dataset_id": "dataset_b_audit_ledger",
+  "files": [
+    {
+      "bytes": 225212,
+      "path": "FAILURE_SHAPES_LOG.jsonl",
+      "row_count": 226,
+      "sha256": "9279806f7ee310f28d09cf20dfda989dd5f9cf31b60a8c037a7eccc9eb192517",
+      "upstream_path": "results/failure_shape_ledger/FAILURE_SHAPES_LOG.jsonl"
+    },
+    {
+      "bytes": 778823,
+      "path": "ledger.json",
+      "row_count": 398,
+      "sha256": "8a57e1839621be50fd8e6a2d9ec1884ffff5061153b4f66240e896326e99a86a",
+      "upstream_path": "results/chemistry_dashboard/ledger.json"
+    }
+  ],
+  "schema": "voi-gate-bench-provenance-v1",
+  "selection_rule": "Full unedited verbatim copies of both ledger files including every false alarm, caveat, reviewer defect, errata correction, and R1/R2 miss; zero rows dropped or edited.",
+  "title": "Full Unedited Multi-Agent Verification & Failure-Shape Audit Ledger (Ratchet-2 R2)",
+  "upstream_github_commit_sha": "a2829198d7e3f356f29a56a1fef43809e6d37761",
+  "upstream_github_repository": "https://github.com/Atlas3DSS/chemistry-coprocessor",
+  "upstream_hf_dataset": "https://huggingface.co/datasets/Atlas3D/verified-ledger-ratchet2-raw-traces",
+  "upstream_hf_revision_sha": "042bda11bf6bbc284cb830596d495dcd0ad25bcf"
+}
